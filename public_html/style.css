@@ -790,7 +790,7 @@ ul { list-style: none; }
   color: var(--green-700);
 }
 
-.card-heading { flex: 1; min-width: 0; padding-top: 2px; }
+.card-heading { flex: 1; min-width: 0; padding-top: 4px; }
 .card-title {
   font-size: var(--text-md);
   font-weight: 700;
@@ -808,24 +808,6 @@ ul { list-style: none; }
 }
 .card-main-link:focus-visible { box-shadow: none; }
 .card-main-link:focus-visible::after { box-shadow: var(--focus-ring); }
-
-.card-cats {
-  display: flex;
-  gap: 4px;
-  flex-shrink: 0;
-}
-.card-cat {
-  position: relative;
-  z-index: 1;
-  display: grid;
-  place-items: center;
-  width: 30px; height: 30px;
-  border-radius: 50%;
-  background: var(--green-50);
-  color: var(--green-700);
-}
-.card-cat .icon { width: 17px; height: 17px; stroke-width: 1.75; }
-.card-cat-more { font-size: var(--text-xs); font-weight: 700; color: var(--green-700); }
 
 .card-badges { display: flex; flex-wrap: wrap; gap: 6px; }
 .badge {
@@ -1394,7 +1376,6 @@ body.map-page { height: 100dvh; min-height: 0; overflow: hidden; }
 
   .card { padding: var(--s-4); }
   .card-logo { width: 56px; height: 56px; }
-  .card-cats { display: none; }
   .card-action { height: 42px; }
   .card-action.is-icon { width: 42px; }
 

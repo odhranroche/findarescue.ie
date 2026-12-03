@@ -444,7 +444,7 @@ function buildCard(resource) {
   const card = document.createElement("article");
   card.className = "card" + (status.inactive ? " is-inactive" : "");
 
-  // --- Header: logo (or initials fallback), title, category icons
+  // --- Header: logo (or initials fallback), title
   const head = document.createElement("div");
   head.className = "card-head";
 
@@ -481,33 +481,6 @@ function buildCard(resource) {
   heading.appendChild(title);
   head.appendChild(heading);
 
-  const cats = getCategories(resource);
-  if (cats.length) {
-    const catRow = document.createElement("div");
-    catRow.className = "card-cats";
-    // Up to two icons; with three or more, show one icon plus a "+N" chip
-    // so long category lists never squeeze the title.
-    const known = cats.filter(cat => CATEGORIES[cat]);
-    const shown = known.length > 2 ? known.slice(0, 1) : known;
-    shown.forEach(cat => {
-      const label = t(CATEGORIES[cat].key);
-      const span = document.createElement("span");
-      span.className = "card-cat";
-      span.title = label;
-      span.innerHTML = `${icon(CATEGORIES[cat].icon)}<span class="visually-hidden">${escapeHtml(label)}</span>`;
-      catRow.appendChild(span);
-    });
-    if (known.length > shown.length) {
-      const rest = known.slice(shown.length).map(cat => t(CATEGORIES[cat].key));
-      const more = document.createElement("span");
-      more.className = "card-cat card-cat-more";
-      more.title = rest.join(", ");
-      more.textContent = "+" + rest.length;
-      more.setAttribute("aria-label", rest.join(", "));
-      catRow.appendChild(more);
-    }
-    head.appendChild(catRow);
-  }
   card.appendChild(head);
 
   // --- Status badges (the registered-charity tick sits beside the title instead)

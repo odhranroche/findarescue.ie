@@ -1093,7 +1093,7 @@ var resources = [
   },
   {
     title: "Waterford Animal Welfare",
-    description: "**This group does not have recent online activity - they might not be currently active.** A non-profit group dedicated to the lifetime care of abused and neglected animals, with the overriding ethos of protecting all animals from exploitation and harm.",
+    description: "A non-profit group dedicated to the lifetime care of abused and neglected animals, with the overriding ethos of protecting all animals from exploitation and harm.",
     category: ["Dogs", "Cats"],
     url: "https://www.waterfordanimalwelfare.com/",
     tags: ["Munster", "Waterford", "Rescue"],
