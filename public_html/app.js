@@ -250,18 +250,39 @@ function isMobilePanel() {
 }
 
 function openLocationPanel() {
-  document.getElementById("locationPanel").classList.add("open");
+  const panel = document.getElementById("locationPanel");
+  panel.classList.add("open");
   document.getElementById("locationTrigger").setAttribute("aria-expanded", "true");
-  if (isMobilePanel()) document.body.classList.add("sheet-open");
+  if (isMobilePanel()) {
+    // Bottom sheet: modal on phones, so move focus into it
+    document.body.classList.add("sheet-open");
+    panel.setAttribute("aria-modal", "true");
+    const first = panel.querySelector("input[type='checkbox']");
+    if (first) first.focus({ preventScroll: true });
+  }
 }
-function closeLocationPanel() {
+// restoreFocus: send focus back to the trigger (Done / Close / Escape)
+function closeLocationPanel(restoreFocus = false) {
   const panel = document.getElementById("locationPanel");
   if (!panel) return;
   const wasOpen = panel.classList.contains("open");
+  const focusWasInside = panel.contains(document.activeElement);
   panel.classList.remove("open");
+  panel.removeAttribute("aria-modal");
   document.getElementById("locationTrigger").setAttribute("aria-expanded", "false");
   document.body.classList.remove("sheet-open");
+  if (wasOpen && (restoreFocus || focusWasInside)) document.getElementById("locationTrigger").focus();
   return wasOpen;
+}
+// Keeps Tab inside the bottom sheet while it is open on phones
+function trapSheetFocus(e) {
+  if (e.key !== "Tab" || !document.body.classList.contains("sheet-open")) return;
+  const panel = document.getElementById("locationPanel");
+  const focusable = [...panel.querySelectorAll("button, input")].filter(el => el.offsetParent !== null);
+  if (!focusable.length) return;
+  const first = focusable[0], last = focusable[focusable.length - 1];
+  if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+  else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
 }
 function toggleLocationPanel() {
   const isOpen = document.getElementById("locationPanel").classList.contains("open");
@@ -671,8 +692,9 @@ document.addEventListener("DOMContentLoaded", () => {
     if (removeBtn) removeLocationTag(removeBtn.dataset.remove);
   });
   document.getElementById("locationTrigger").addEventListener("click", toggleLocationPanel);
-  document.getElementById("locationDoneBtn").addEventListener("click", closeLocationPanel);
-  document.getElementById("locationCloseBtn").addEventListener("click", closeLocationPanel);
+  document.getElementById("locationDoneBtn").addEventListener("click", () => closeLocationPanel(true));
+  document.getElementById("locationCloseBtn").addEventListener("click", () => closeLocationPanel(true));
+  document.addEventListener("keydown", trapSheetFocus);
   document.getElementById("locationClearAllBtn").addEventListener("click", clearSelectedLocations);
 
   document.addEventListener("click", (e) => {
@@ -698,7 +720,7 @@ document.addEventListener("DOMContentLoaded", () => {
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape") {
       hideCharityTip();
-      if (closeLocationPanel()) document.getElementById("locationTrigger").focus();
+      closeLocationPanel(true);
     }
   });
 
