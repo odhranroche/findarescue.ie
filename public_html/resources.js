@@ -1508,7 +1508,7 @@ var resources = [
     donation: "",
     instagram: "https://www.instagram.com/paulines_rescue/",
     facebook: "https://www.facebook.com/paulinesrescuecork/",
-    website: "",
+    website: "https://www.petadoptionwebsite.com/rescue/paulines-rescue",
     rcn: ""
   },
   {
@@ -2207,7 +2207,7 @@ var resources = [
     donation: "https://www.paypal.com/paypalme/whiskersandpurrs",
     instagram: "https://www.instagram.com/whiskersandpurrsrescue/",
     facebook: "https://www.facebook.com/whiskersandpurrsrescue/",
-    website: "",
+    website: "https://www.petadoptionwebsite.com/rescue/whiskers-and-purrs",
     rcn: ""
   },
   {
@@ -2487,7 +2487,7 @@ var resources = [
     donation: "https://www.paypal.com/paypalme/friendsofrescue",
     instagram: "https://www.instagram.com/friendsofrescueni/",
     facebook: "https://www.facebook.com/friendsofrescueireland/",
-    website: "",
+    website: "https://www.petadoptionwebsite.com/rescue/friends-of-rescue-ni",
     rcn: ""
   },
   {
