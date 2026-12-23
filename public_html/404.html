@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<!-- Error page, shown for addresses that don't exist.
+     Upload it to public_html like any other page. Don't edit it in Hostinger's Error Pages editor: that strips out the design.
+     The base tag makes every link and picture work from any address, so keep it first in the head. -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <base href="/">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#FCF9F1">
+
+  <title>Page not found | FindARescue.ie</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=Patrick+Hand&amp;display=swap">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/tab-icon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="images/tab-icon.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="stylesheet" href="style.css">
+  <!-- Ink and wash look: loads after style.css. After changing ink.css, raise the number on every page so visitors get the new version. -->
+  <link rel="stylesheet" href="ink.css?v=2">
+  <script src="translations.js?v=2"></script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-HE9ERV2XF4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-HE9ERV2XF4');
+  </script>
+</head>
+<body class="page-404">
+
+<!-- Navigation: shared. Keep identical in index.html, about.html and map.html (only the "active" link differs). -->
+<header class="nav-header">
+  <div class="nav-container">
+    <a href="index.html" class="brand" aria-label="FindARescue.ie home">
+      <img src="images/FAR_symbol.webp" alt="" width="36" height="36">
+      <span class="site-title">FindARescue<span class="tld">.ie</span></span>
+    </a>
+    <nav aria-label="Main">
+      <ul class="nav-tabs">
+        <li><a href="index.html" data-i18n="navHome">Home</a></li>
+        <li><a href="map.html" data-i18n="navMap">Map</a></li>
+        <li><a href="about.html" data-i18n="navAbout">About</a></li>
+      </ul>
+    </nav>
+    <button type="button" class="lang-switch" id="langToggle" onclick="toggleLang()" role="switch" aria-checked="false" aria-label="Switch to Irish">
+      <span class="lang-switch-track"><span class="lang-switch-thumb"></span></span>
+      <span class="lang-switch-label">English</span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section class="empty-state not-found">
+    <span class="empty-icon" aria-hidden="true"></span>
+    <h1 data-i18n="notFoundTitle">Page not found</h1>
+    <p data-i18n="notFoundText">There's nothing at this address. It may have a typo, or the page may have moved.</p>
+    <a class="btn btn-primary" href="index.html"><svg class="icon" aria-hidden="true"><use href="icons.svg#i-search"/></svg><span data-i18n="heroTitle">Find an animal rescue near you</span></a>
+  </section>
+</main>
+
+<!-- Footer: shared. Keep identical in index.html and about.html. -->
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="brand brand-light">
+        <img src="images/FAR_symbol.webp" alt="" width="36" height="36">
+        <span class="site-title">FindARescue<span class="tld">.ie</span></span>
+      </a>
+      <p data-i18n="footerTagline">A free, volunteer-run directory of animal rescues across all 32 counties.</p>
+      <p class="footer-values" data-i18n="footerValues">No ads · No sponsorship · No data sold</p>
+    </div>
+    <nav class="footer-col" aria-label="Footer">
+      <h2 data-i18n="footerExplore">Explore</h2>
+      <a href="index.html" data-i18n="navHome">Home</a>
+      <a href="map.html" data-i18n="navMap">Map</a>
+      <a href="about.html" data-i18n="navAbout">About</a>
+      <a href="index.html#safety" data-i18n="safetyLinkText">Online safety information</a>
+    </nav>
+    <div class="footer-col">
+      <h2 data-i18n="footerContact">Contact</h2>
+      <a href="mailto:info@findarescue.ie">info@findarescue.ie</a>
+      <a href="https://www.instagram.com/findarescue.ie/" target="_blank" rel="noopener">@findarescue.ie</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span data-i18n="footerCopyright">Copyright FindARescue.ie 2026</span>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -185,6 +185,8 @@ const translations = {
     aboutContributorsIntro: "I am so grateful to everyone who has contributed to FindARescue. These lovely people all helped the development of the website and I am extremely thankful for them:",
     aboutDonorsTitle: "Donors",
     aboutTranslatorsTitle: "Translators",
+    notFoundTitle: "Page not found",
+    notFoundText: "There's nothing at this address. It may have a typo, or the page may have moved.",
   },
   // ga version 2 - 8 Oct 2026
   ga: {
@@ -352,6 +354,8 @@ const translations = {
     aboutContributorsIntro: "I am so grateful to everyone who has contributed to FindARescue. These lovely people all helped the development of the website and I am extremely thankful for them:", // TODO (ga)
     aboutDonorsTitle: "Donors", // TODO (ga)
     aboutTranslatorsTitle: "Translators", // TODO (ga)
+    notFoundTitle: "Page not found", // TODO (ga)
+    notFoundText: "There's nothing at this address. It may have a typo, or the page may have moved.", // TODO (ga)
   },
 
 };
