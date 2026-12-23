@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Learn about FindARescue.ie - Ireland's most comprehensive animal rescue database.">
-  <meta name="theme-color" content="#0E3326">
+  <meta name="theme-color" content="#FCF9F1">
 
   <meta property="og:title" content="About FindARescue.ie – Ireland's Animal Rescue Database">
   <meta property="og:description" content="Find animal rescues across all 32 Irish counties.">
@@ -16,9 +16,11 @@
   <link rel="canonical" href="https://findarescue.ie/about.html">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=Patrick+Hand&amp;display=swap">
   <link rel="icon" type="image/x-icon" href="images/icon.png">
   <link rel="stylesheet" href="style.css">
+  <!-- Ink and wash look: loads after style.css -->
+  <link rel="stylesheet" href="ink.css">
   <script src="translations.js"></script>
 
   <!-- Google tag (gtag.js) -->
@@ -98,14 +100,14 @@
         <h1 class="hero-title" data-i18n="aboutPageTitle">About FindARescue.ie</h1>
         <p class="hero-lede" data-i18n="aboutIntro">FindARescue.ie is Ireland's most comprehensive database of animal rescue organisations, shelters, and welfare groups. Our mission is to:</p>
         <ul class="mission-list">
-          <li><svg class="icon" aria-hidden="true"><use href="icons.svg#i-hand"/></svg><span data-i18n="aboutMissionLine1">Promote the incredible work of animal rescue organisations across Ireland</span></li>
-          <li><svg class="icon" aria-hidden="true"><use href="icons.svg#i-house"/></svg><span data-i18n="aboutMissionLine2">Encourage pet adoption instead of purchasing</span></li>
-          <li><svg class="icon" aria-hidden="true"><use href="icons.svg#i-wildlife"/></svg><span data-i18n="aboutMissionLine3">Raise awareness of local wildlife welfare groups</span></li>
+          <li><img class="mission-drawing" src="images/ink/animal-all.svg" alt="" width="120" height="100"><span data-i18n="aboutMissionLine1">Promote the incredible work of animal rescue organisations across Ireland</span></li>
+          <li><img class="mission-drawing" src="images/ink/mark-house.svg" alt="" width="120" height="100"><span data-i18n="aboutMissionLine2">Encourage pet adoption instead of purchasing</span></li>
+          <li><img class="mission-drawing" src="images/ink/animal-wildlife.svg" alt="" width="120" height="100"><span data-i18n="aboutMissionLine3">Raise awareness of local wildlife welfare groups</span></li>
         </ul>
       </div>
       <figure class="hero-art about-photo">
         <div class="hero-logo-card photo-blob">
-          <img src="images/toast-1000.webp" srcset="images/toast-600.webp 600w, images/toast-1000.webp 1000w" sizes="(max-width: 900px) 300px, 400px" alt="Photo of author and dog Toast" width="1000" height="748" fetchpriority="high">
+          <img src="images/toast-1000.webp" srcset="images/toast-600.webp 600w, images/toast-1000.webp 1000w" sizes="(max-width: 900px) 320px, 420px" alt="Photo of author and dog Toast" width="1000" height="748" fetchpriority="high">
         </div>
         <figcaption data-i18n="aboutPhotoCaption">Me and foster dog Toast.</figcaption>
       </figure>
@@ -116,7 +118,7 @@
   <section class="about-block">
     <div class="container about-row">
       <div class="about-label">
-        <span class="about-icon"><svg class="icon" aria-hidden="true"><use href="icons.svg#i-heart"/></svg></span>
+        <img class="about-drawing" src="images/ink/mark-heart.svg" alt="" width="120" height="100">
         <h2 class="section-title" data-i18n="aboutWhoTitle">Who we are</h2>
       </div>
       <div class="about-body prose">
@@ -139,7 +141,7 @@
   <section class="about-block">
     <div class="container about-row">
       <div class="about-label">
-        <span class="about-icon"><svg class="icon" aria-hidden="true"><use href="icons.svg#i-paw"/></svg></span>
+        <img class="about-drawing" src="images/ink/animal-dogs.svg" alt="" width="120" height="100">
         <h2 class="section-title" data-i18n="aboutForWhoTitle">Who this website is for</h2>
       </div>
       <div class="about-body">
@@ -173,7 +175,7 @@
   <section class="about-block" id="contact">
     <div class="container about-row">
       <div class="about-label">
-        <span class="about-icon"><svg class="icon" aria-hidden="true"><use href="icons.svg#i-mail"/></svg></span>
+        <img class="about-drawing" src="images/ink/mark-mail.svg" alt="" width="120" height="100">
         <h2 class="section-title" data-i18n="aboutContactTitle">Contact us</h2>
       </div>
       <div class="about-body prose">
@@ -191,7 +193,7 @@
   <section class="about-block" id="support">
     <div class="container about-row">
       <div class="about-label">
-        <span class="about-icon"><svg class="icon" aria-hidden="true"><use href="icons.svg#i-coffee"/></svg></span>
+        <img class="about-drawing" src="images/ink/mark-mug.svg" alt="" width="120" height="100">
         <h2 class="section-title" data-i18n="aboutSupportTitle">Support us</h2>
       </div>
       <div class="about-body">
@@ -233,7 +235,7 @@
   <section class="about-block" id="contributors">
     <div class="container about-row">
       <div class="about-label">
-        <span class="about-icon"><svg class="icon" aria-hidden="true"><use href="icons.svg#i-hand"/></svg></span>
+        <img class="about-drawing" src="images/ink/mark-posy.svg" alt="" width="120" height="100">
         <h2 class="section-title" data-i18n="aboutContributorsTitle">Contributors</h2>
       </div>
       <div class="about-body">

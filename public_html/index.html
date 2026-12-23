@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Explore Ireland's animal rescue network. Find and support local rescue centres, shelters, and animal welfare organisations near you.">
-  <meta name="theme-color" content="#0E3326">
+  <meta name="theme-color" content="#FCF9F1">
 
   <meta property="og:title" content="FindARescue.ie – Ireland's Animal Rescue Database">
   <meta property="og:description" content="Find animal rescues across all 32 Irish counties.">
@@ -17,11 +17,13 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&amp;family=Patrick+Hand&amp;display=swap">
 
   <link rel="icon" type="image/x-icon" href="images/icon.png">
 
   <link rel="stylesheet" href="style.css">
+  <!-- Ink and wash look: loads after style.css -->
+  <link rel="stylesheet" href="ink.css">
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-HE9ERV2XF4"></script>
@@ -81,12 +83,19 @@
 </header>
 
 <main>
-  <!-- Hero + search -->
+  <!-- Hero + search. The logo dog is the only orange thing on the page. -->
   <section class="hero">
-    <div class="container hero-grid">
+    <div class="hero-scene" aria-hidden="true">
+      <picture>
+        <source media="(min-width: 641px)" srcset="images/ink/hero-wide.svg" width="1920" height="720">
+        <img class="hero-picture" src="images/ink/hero-phone.svg" alt="" width="390" height="300">
+      </picture>
+      <img class="hero-logo" src="images/ink/logo.webp" data-src-en="images/ink/logo.webp" data-src-ga="images/ink/logo-ga.webp" alt="" width="1000" height="785" fetchpriority="high">
+    </div>
+
+    <div class="container">
       <div class="hero-copy">
         <h1 class="hero-title" data-i18n="heroTitle">Find an animal rescue near you</h1>
-        <p class="hero-lede" data-i18n="homeTagline">Ireland's most comprehensive animal rescue database.</p>
 
         <!-- Search + location filter -->
         <div class="search-panel" id="searchPanel" role="search">
@@ -131,14 +140,7 @@
           <button type="button" class="link-btn" data-open-safety data-i18n="safetyLinkText">Online safety information</button>
         </p>
       </div>
-
-      <div class="hero-art" aria-hidden="true">
-        <div class="hero-logo-card">
-          <img src="images/hero-logo.webp" data-src-en="images/hero-logo.webp" data-src-ga="images/hero-logo-ga.webp" alt="" width="1000" height="786" fetchpriority="high">
-        </div>
-      </div>
     </div>
-
   </section>
 
   <!-- Directory -->
