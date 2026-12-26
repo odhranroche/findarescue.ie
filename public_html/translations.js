@@ -170,6 +170,8 @@ const translations = {
     noResultsHint: "Try a different word or county, or clear your filters to see every organisation.",
     charityBadgeLabel: "Registered charity",
     inactiveLabel: "May be inactive",
+    cardAnimalsLabel: "Mostly works with:",
+    cardLocationLabel: "Location:",
     closeLabel: "Close",
     footerTagline: "A free, volunteer-run directory of animal rescues across all 32 counties.",
     footerValues: "No ads · No sponsorship · No data sold",
@@ -339,6 +341,8 @@ const translations = {
     noResultsHint: "Try a different word or county, or clear your filters to see every organisation.", // TODO (ga)
     charityBadgeLabel: "Carthanacht chláraithe", // TODO (ga)
     inactiveLabel: "May be inactive", // TODO (ga)
+    cardAnimalsLabel: "Mostly works with:", // TODO (ga)
+    cardLocationLabel: "Location:", // TODO (ga)
     closeLabel: "Dún", // TODO (ga)
     footerTagline: "A free, volunteer-run directory of animal rescues across all 32 counties.", // TODO (ga)
     footerValues: "No ads · No sponsorship · No data sold", // TODO (ga)

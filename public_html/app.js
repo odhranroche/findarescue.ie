@@ -384,6 +384,7 @@ function matchesCategory(resource, cat) {
 // Registered-charity tick
 // A small tick after the rescue's name. Hover / keyboard focus (desktop) or
 // a tap (touch) shows "Registered charity number: X" in one shared bubble.
+// The animal row on each card uses the same bubble for the animals' names.
 // ==========================================================================
 let charityTipEl = null;
 let charityTipOwner = null;
@@ -453,6 +454,58 @@ function buildCharityTick(rcn) {
 }
 
 // ==========================================================================
+// Animal row
+// The same six menu drawings on every card, in the menu's order (drawings and
+// greying are in ink.css). Animals the organisation doesn't list are greyed
+// out and hidden from screen readers, which hear "Mostly works with:" and
+// then a list of just the animals it does.
+// Hover (mouse) or a tap (touch) shows the animal's name in the shared bubble.
+// The drawings are not links: clicking one does nothing, so nobody expects a
+// page about that animal.
+// ==========================================================================
+function buildAnimalRow(resource) {
+  const listed = getCategories(resource);
+  const row = document.createElement("div");
+  row.className = "card-animals";
+
+  const label = document.createElement("p");
+  label.className = "card-animals-label";
+  label.textContent = t("cardAnimalsLabel");
+  row.appendChild(label);
+
+  const list = document.createElement("ul");
+  list.setAttribute("role", "list"); // Safari drops the list role when bullets are hidden
+  CATEGORY_CONFIG.filter(cat => cat.value !== "All").forEach(cat => {
+    const name = t(cat.key);
+    const item = document.createElement("li");
+    item.className = "card-animal";
+    item.dataset.category = cat.value;
+    item.dataset.tip = name;
+    if (!listed.includes(cat.value)) {
+      item.classList.add("is-off");
+      item.setAttribute("aria-hidden", "true");
+    }
+    item.innerHTML = `<span class="visually-hidden">${escapeHtml(name)}</span>`;
+    list.appendChild(item);
+  });
+
+  list.addEventListener("pointerover", (e) => {
+    const item = e.target.closest(".card-animal");
+    if (item && e.pointerType === "mouse") showCharityTip(item);
+  });
+  list.addEventListener("pointerleave", (e) => { if (e.pointerType === "mouse") hideCharityTip(); });
+  list.addEventListener("pointerdown", (e) => { lastPointerType = e.pointerType; });
+  list.addEventListener("click", (e) => {
+    const item = e.target.closest(".card-animal");
+    if (!item || lastPointerType === "mouse") return; // hovering already shows the name
+    if (charityTipOwner !== item || charityTipEl.hidden) showCharityTip(item);
+    else hideCharityTip();
+  });
+  row.appendChild(list);
+  return row;
+}
+
+// ==========================================================================
 // Card rendering
 // ==========================================================================
 function buildCard(resource) {
@@ -465,6 +518,7 @@ function buildCard(resource) {
 
   const card = document.createElement("article");
   card.className = "card" + (status.inactive ? " is-inactive" : "");
+  card.setAttribute("aria-label", status.title);
 
   // --- Header: logo (or initials fallback), title
   const head = document.createElement("div");
@@ -523,11 +577,19 @@ function buildCard(resource) {
   description.textContent = status.description;
   card.appendChild(description);
 
+  // --- Animals
+  card.appendChild(buildAnimalRow(resource));
+
   // --- Location tags
   if (locTags.length) {
     const places = document.createElement("div");
     places.className = "tags-container";
     places.innerHTML = icon("pin", "tags-icon");
+    // The pin is what tells sighted visitors these are places, so give it a name
+    const pin = places.firstElementChild;
+    pin.removeAttribute("aria-hidden");
+    pin.setAttribute("role", "img");
+    pin.setAttribute("aria-label", t("cardLocationLabel"));
     locTags.forEach(tag => {
       const tagElement = document.createElement("span");
       tagElement.className = `tag ${tagColorClass(tag)}`;
@@ -704,8 +766,8 @@ document.addEventListener("DOMContentLoaded", () => {
     if (!e.target.closest("#locationFilter")) closeLocationPanel();
   });
 
-  // Charity tick bubble: close on any outside tap, scroll or resize
-  document.addEventListener("click", (e) => { if (!e.target.closest(".charity-tick")) hideCharityTip(); });
+  // Shared bubble (charity tick, animal names): close on any outside tap, scroll or resize
+  document.addEventListener("click", (e) => { if (!e.target.closest(".charity-tick, .card-animal")) hideCharityTip(); });
   window.addEventListener("scroll", hideCharityTip, { passive: true });
   window.addEventListener("resize", hideCharityTip);
 
