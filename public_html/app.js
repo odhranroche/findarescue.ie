@@ -459,8 +459,9 @@ function buildCard(resource) {
   const status = parseStatus(resource);
   const tags = resource.tags || [];
   const locTags = tags.filter(isLocationTag);
-  // Counties first, then provinces / National — reads more naturally.
-  locTags.sort((a, b) => (PROVINCES.includes(a) || a === "National") - (PROVINCES.includes(b) || b === "National"));
+  // Most specific to least: counties, then provinces, then National.
+  const locRank = tag => tag === "National" ? 2 : PROVINCES.includes(tag) ? 1 : 0;
+  locTags.sort((a, b) => locRank(a) - locRank(b));
 
   const card = document.createElement("article");
   card.className = "card" + (status.inactive ? " is-inactive" : "");
