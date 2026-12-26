@@ -1,0 +1,61 @@
+/* Both languages are in the page. The language switch sets lang on <html>. */
+.ga { display: none; }
+[lang="ga"] .ga { display: revert; }
+[lang="ga"] .en { display: none; }
+
+.list-top { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 32px clamp(32px, 6vw, 80px); align-items: center; }
+.home-button { margin-top: 20px; --wash: var(--water); }
+.home-button .icon { width: 22px; height: 22px; }
+.trust a { color: var(--ink); font-weight: 600; text-decoration-thickness: 2px; }
+.trust { margin-top: 16px; font-size: .95rem; color: var(--ink-2); }
+.download { display: grid; gap: 12px; justify-items: start; padding: 22px 24px 18px; }
+.download h2 { font-size: 1.7rem; }
+.facts { font-size: .875rem; line-height: 1.5; color: var(--muted); }
+
+.counties { padding: clamp(24px, 3vw, 40px) 0 clamp(32px, 4vw, 48px); }
+.counties ul { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0 -4px; }
+.counties .tag { display: block; padding: 7px 14px 8px; font-size: 1.2rem; text-decoration: none; }
+.counties .tag:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+
+.county { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 3.4fr); gap: 20px clamp(24px, 4vw, 56px); align-items: start; padding: clamp(32px, 4vw, 48px) 0; background: url("images/ink/stitch.svg") left top / 240px 6px repeat-x; }
+.county-label { position: sticky; top: calc(var(--nav-h) + 24px); font-size: .95rem; }
+.county-label p { margin-top: 6px; }
+.back { display: inline-block; padding: 6px 0; color: var(--ink); }
+.entries { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 34px clamp(24px, 3.4vw, 44px); }
+.entry:target h3 a { background: var(--sun); }
+.entry h3 { font-size: 1.5rem; line-height: 1.15; font-weight: 400; text-wrap: balance; }
+.entry h3 a { color: var(--ink); text-decoration: none; }
+.entry h3 a:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.entry .badge { margin-top: 6px; }
+.entry div { margin: 6px 0 8px; font-size: .95rem; line-height: 1.55; }
+.links { display: flex; flex-wrap: wrap; gap: 0 20px; margin-top: 2px; }
+.links a { padding: 8px 0; font-family: var(--hand); font-size: 1.2rem; line-height: 1.3; color: var(--ink); text-decoration-thickness: 2px; }
+.links a:hover, .back:hover, .also a:hover { text-decoration-thickness: 3.5px; }
+.also { line-height: 1.9; }
+.entries + .also { margin-top: 28px; }
+.also a { color: var(--ink); }
+
+@media (max-width: 900px) {
+  .list-top, .county { grid-template-columns: minmax(0, 1fr); }
+  .county-label { position: static; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 16px; }
+  .county-label p { margin: 0; }
+  .back { margin-left: auto; }
+}
+@media (max-width: 350px) {
+  .home-button { padding-inline: 10px; }  /* the Irish label is long */
+}
+@media (max-width: 640px) {
+  .entries { grid-template-columns: minmax(0, 1fr); gap: 26px; }
+}
+@media print {
+  .counties, .back, .home-button, .download, .trust { display: none; }
+  .hero { padding: 0; }
+  .county { display: block; padding: 14pt 0 0; }
+  .county-label { position: static; margin-bottom: 8pt; }
+  .county-label h2 { break-after: avoid; }
+  .entries { gap: 12pt 20pt; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .entry { break-inside: avoid; }
+  .links { display: block; }
+  .links a { display: block; padding: 0; font: 8pt var(--font); text-decoration: none; overflow-wrap: anywhere; }
+  .links a::after { content: ": " attr(href); }
+}

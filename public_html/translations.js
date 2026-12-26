@@ -207,6 +207,19 @@ const translations = {
     pageTitleMap: "Animal Rescue Map Ireland | FindARescue.ie",
     pageTitleAbout: "About Us | FindARescue.ie – Ireland's Animal Rescue Database",
     pageTitleNotFound: "Page not found | FindARescue.ie",
+
+    // rescues.html (downloadable list of rescues)
+    pageTitleList: "Downloadable List of Rescues | FindARescue.ie",
+    navList: "Downloadable list of rescues",
+    listIntro: "Every organisation on FindARescue.ie on one page, sorted by county.",
+    listBackHome: "Back to Home",
+    listDownloadTitle: "Download the list",
+    listDownloadText: "One JSON file with each organisation's name, description, location, animals, links and charity number.",
+    listDownloadButton: "Download JSON",
+    listUpdated: "Updated",
+    listJump: "Jump to a county",
+    listBack: "All counties",
+    listSeeAlso: "See also:",
   },
   // ga version 3 - 26 Dec 2026
   ga: {
@@ -394,6 +407,19 @@ const translations = {
     pageTitleMap: "Léarscáil tarrthála ainmhithe na hÉireann | FindARescue.ie",
     pageTitleAbout: "Maidir linn | FindARescue.ie – Bunachar sonraí tarrthála ainmhithe na hÉireann",
     pageTitleNotFound: "Níor aimsíodh an leathanach | FindARescue.ie",
+
+    // rescues.html (downloadable list of rescues)
+    pageTitleList: "Liosta in-íoslódáilte d'eagraíochtaí tarrthála | FindARescue.ie",
+    navList: "Liosta in-íoslódáilte d'eagraíochtaí tarrthála",
+    listIntro: "Gach eagraíocht atá ar FindARescue.ie, liostaithe de réir contae ar aon leathanach amháin.",
+    listBackHome: "Ar ais chuig an leathanach baile",
+    listDownloadTitle: "Íoslódáil an liosta",
+    listDownloadText: "Comhad JSON amháin leis na sonraí seo faoi gach eagraíocht: ainm, cur síos, suíomh, ainmhithe, naisc agus uimhir charthanais.",
+    listDownloadButton: "Íoslódáil JSON",
+    listUpdated: "Nuashonraithe:",
+    listJump: "Léim chuig contae",
+    listBack: "Gach contae",
+    listSeeAlso: "Féach freisin:",
   },
 
 };

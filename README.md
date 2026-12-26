@@ -24,6 +24,8 @@ public_html/
 ├── index.html         Directory page
 ├── map.html           Map page
 ├── about.html         About page
+├── rescues.html       Downloadable list of rescues, all on one page (made by build-list/build.js)
+├── rescues.json       The same list as a download (made by build-list/build.js)
 ├── resources.js       The data: one entry per rescue
 ├── translations.js    Every interface string, in English (en) and Irish (ga)
 ├── app.js             Directory logic: filtering, search, rendering
@@ -40,6 +42,7 @@ public_html/
 - **`resources.js`** defines a global `resources` array. Each entry has a title, description, animal category, location tags (province and county), logo, and links for website, donation, location, Instagram and Facebook, plus a charity number where there is one. **To add or edit a rescue, edit this file** and add its logo to `images/RescueLogos/`.
 - **`translations.js`** holds each interface string once under `en` and once under `ga`, with the same keys in both. HTML elements opt in with `data-i18n` attributes. Irish values that are still English placeholders are marked `// TODO (ga)`. A rescue's Irish description is stored in an optional `description_ga` field in `resources.js`, and English is shown when it is missing.
 - **`app.js`** reads both of those files to build the page. The script order in `index.html` matters: `resources.js`, then `translations.js`, then `app.js`, loaded synchronously with no `defer` or `async`.
+- **`rescues.html` and `rescues.json`** are a second copy of the listings, for people who want the whole list and for crawlers that don't run JavaScript. **After changing `resources.js`, rebuild them:** run `node build-list/build.js` from the top-level folder (needs [Node.js](https://nodejs.org)), then upload both. The page names the homepage as its canonical address, so it is left out of `sitemap.xml` on purpose.
 - **Adding an animal category:** add it to `CATEGORY_CONFIG` in `app.js`, add its label key to both `en` and `ga` in `translations.js`, and add its icon to `icons.svg`.
 
 ### Hosting
