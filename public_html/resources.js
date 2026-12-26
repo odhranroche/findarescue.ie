@@ -2,6 +2,7 @@ var resources = [
   {
     title: "Mid Antrim Animal Sanctuary",
     description: "Rescues and rehomes dogs and cats in Antrim town, since 1996. Animals that can't be rehomed stay for life.",
+    description_ga: "Tarrthálann siad madraí agus cait i mbaile Aontroma ó 1996 agus faigheann siad baile nua dóibh. Fanann ainmhithe nach féidir baile nua a fháil dóibh ann ar feadh a saoil.",
     category: ["Dogs", "Cats"],
     url: "https://midantrim.org/",
     tags: ["Antrim", "Ulster", "Sanctuary"],
@@ -16,6 +17,7 @@ var resources = [
   {
     title: "Crosskennan Lane Animal Sanctuary",
     description: "Sanctuary near Antrim for horses and ponies, plus dogs, cats and chickens. Some are rehomed and others stay for life. Visits by appointment.",
+    description_ga: "Tearmann gar d'Aontroim do chapaill agus do chapaillíní, chomh maith le madraí, cait agus sicíní. Faightear baile nua do chuid acu agus fanann an chuid eile ann ar feadh a saoil. Ní mór coinne a dhéanamh roimh ré.",
     category: ["Dogs", "Cats", "Birds", "Equines"],
     url: "https://www.crosskennanlane.co.uk/",
     tags: ["Antrim", "Ulster", "Sanctuary", "Rescue"],
@@ -30,6 +32,7 @@ var resources = [
   {
     title: "Dog Control for Armagh City, Banbridge and Craigavon Borough Council",
     description: "Municipal dog control service providing stray dog collection and rehoming services.",
+    description_ga: "Seirbhís rialaithe madraí na comhairle. Bailíonn siad madraí seachráin agus faigheann siad baile nua dóibh.",
     category: "Dogs",
     url: "https://www.armaghbanbridgecraigavon.gov.uk/resident/dog-control/",
     tags: ["Armagh", "Down", "Ulster", "Municipal Animal Control"],
@@ -44,6 +47,7 @@ var resources = [
   {
     title: "Cats Protection",
     description: "UK cat charity that rehomes cats across Northern Ireland, helps with neutering and lists lost and found cats.",
+    description_ga: "Carthanas cat ón Ríocht Aontaithe a fhaigheann baile nua do chait ar fud Thuaisceart Éireann. Cabhraíonn siad le neodrú agus foilsíonn siad liostaí de chait a chuaigh amú agus de chait a fuarthas.",
     category: "Cats",
     url: "https://www.cats.org.uk/armagh",
     tags: ["Armagh", "Ulster", "Rescue"],
@@ -58,6 +62,7 @@ var resources = [
   {
     title: "Carlow SPCA *",
     description: "**This group does not have recent online activity - they might not be currently active.** County branch of the Society for the Prevention of Cruelty to Animals (SPCA), working to prevent animal cruelty and promote welfare through rescue, rehabilitation, and rehoming services.",
+    description_ga: "**Ní raibh aon ghníomhaíocht ar líne ag an ngrúpa seo le déanaí, agus seans nach bhfuil siad gníomhach faoi láthair.** Brainse contae den Chumann um Fhóirithint ar Ainmhithe (SPCA). Oibríonn siad chun drochíde d'ainmhithe a chosc agus leas ainmhithe a chur chun cinn trí ainmhithe a tharrtháil agus a athshlánú, agus trí bhaile nua a fháil dóibh.",
     category: ["Dogs", "Cats"],
     url: "https://www.facebook.com/CarlowSPCA/",
     tags: ["Carlow", "Leinster", "SPCA"],
@@ -72,6 +77,7 @@ var resources = [
   {
     title: "Protecting Pound Dogs Rescue",
     description: "Takes dogs out of council pounds in Carlow and Kilkenny and finds them homes.",
+    description_ga: "Tógann siad madraí as pónaí madraí na gcomhairlí i gCeatharlach agus i gCill Chainnigh agus faigheann siad baile dóibh.",
     category: "Dogs",
     url: "https://www.facebook.com/PPDDOGS/",
     tags: ["Carlow", "Kilkenny", "Leinster", "Rescue"],
@@ -86,6 +92,7 @@ var resources = [
   {
     title: "Cavan SPCA",
     description: "Volunteer-run charity helping dogs and cats in Cavan. Runs neutering schemes and a charity shop in Ballyjamesduff.",
+    description_ga: "Carthanas faoi stiúir oibrithe deonacha a chabhraíonn le madraí agus le cait sa Chabhán. Reáchtálann siad scéimeanna neodraithe agus siopa carthanais i mBaile Shéamais Dhuibh.",
     category: ["Dogs", "Cats"],
     url: "https://www.facebook.com/cavan.spca.3/",
     tags: ["Cavan", "Ulster", "SPCA"],
@@ -100,6 +107,7 @@ var resources = [
   {
     title: "The Kitten Cottage Animal Sanctuary",
     description: "Rescues and rehomes cats and kittens near Virginia, Co. Cavan. Also neuters feral cats.",
+    description_ga: "Tarrthálann siad cait agus piscíní gar d'Achadh an Iúir, Contae an Chabháin, agus faigheann siad baile nua dóibh. Neodraíonn siad cait fhiáine freisin.",
     category: "Cats",
     url: "https://sarahconlon492.wixsite.com/kittencottage",
     tags: ["Cavan", "Ulster", "Rescue"],
@@ -131,6 +139,7 @@ var resources = [
   {
     title: "Cavan Dog Pound",
     description: "Cavan County Council's dog pound. Holds up to 15 dogs and works with rescues to find them homes.",
+    description_ga: "Póna madraí Chomhairle Contae an Chabháin. Tá spás ann do chúig mhadra dhéag ar a mhéad, agus oibríonn siad le heagraíochtaí tarrthála chun baile a fháil dóibh.",
     category: "Dogs",
     url: "https://www.cavancoco.ie/services/environment-climate-action/animal-welfare/dog-pound/",
     tags: ["Cavan", "Ulster", "Municipal Animal Control"],
@@ -145,6 +154,7 @@ var resources = [
   {
     title: "Irish Whale and Dolphin Group",
     description: "Records sightings and strandings of whales, dolphins and porpoises around Ireland. Based in Kilrush, Co. Clare.",
+    description_ga: "Coinníonn siad taifead ar mhíolta móra, ar dheilfeanna agus ar mhuca mara a fheictear nó a bhíonn sáinnithe timpeall na hÉireann. Tá siad lonnaithe i gCill Rois, Contae an Chláir.",
     category: "Wildlife",
     url: "https://iwdg.ie/",
     tags: ["Clare", "Munster", "National", "Wildlife Foundation"],
@@ -159,6 +169,7 @@ var resources = [
   {
     title: "Burren Animal Rescue",
     description: "Volunteer-run rescue in the Burren, Co. Clare, that rehabilitates and rehomes animals.",
+    description_ga: "Eagraíocht tarrthála faoi stiúir oibrithe deonacha sa Bhoirinn, Contae an Chláir. Athshlánaíonn siad ainmhithe agus faigheann siad baile nua dóibh.",
     category: ["Dogs", "Cats", "Equines"],
     url: "https://www.burrenrescue.com/",
     tags: ["Clare", "Munster", "Rescue"],
@@ -173,6 +184,7 @@ var resources = [
   {
     title: "Clare Dog Shelter",
     description: "Clare County Council's dog shelter in Ennis, run by Midland Animal Care. Takes in stray and surrendered dogs and rehomes them.",
+    description_ga: "Dídean madraí Chomhairle Contae an Chláir in Inis, faoi stiúir Midland Animal Care. Glacann siad le madraí seachráin agus le madraí a thugtar suas, agus faigheann siad baile nua dóibh.",
     category: "Dogs",
     url: "https://www.facebook.com/pages/category/Pet-Service/Clare-Dog-Shelter-168496886587581/",
     tags: ["Clare", "Munster", "Shelter"],
@@ -187,6 +199,7 @@ var resources = [
   {
     title: "Clare Animal Welfare",
     description: "Volunteer rescue helping dogs and cats across Clare.",
+    description_ga: "Eagraíocht dheonach tarrthála a chabhraíonn le madraí agus le cait ar fud an Chláir.",
     category: ["Dogs", "Cats"],
     url: "https://www.clareanimalwelfare.ie/",
     tags: ["Clare", "Munster", "Rescue"],
@@ -201,6 +214,7 @@ var resources = [
   {
     title: "An Cat Dubh Sanctuary *",
     description: "Sanctuary specialising in the care and rehoming of cats throughout Clare.",
+    description_ga: "Tearmann do chait. Tugann siad aire do chait ar fud an Chláir agus faigheann siad baile nua dóibh.",
     category: "Cats",
     url: "https://www.facebook.com/An-Cat-Dubh-sanctuary-132464420173018/",
     tags: ["Clare", "Munster", "Sanctuary"],
@@ -215,6 +229,7 @@ var resources = [
   {
     title: "Cork SPCA",
     description: "Independent charity in Cork city. Takes in and rehomes dogs, cats and small animals at its centre in Mahon.",
+    description_ga: "Carthanas neamhspleách i gcathair Chorcaí. Glacann siad le madraí, le cait agus le hainmhithe beaga ina n-ionad i Machain, agus faigheann siad baile nua dóibh.",
     category: ["Dogs", "Cats", "Small Animals"],
     url: "https://cspca.ie/",
     tags: ["Cork", "Munster", "SPCA"],
@@ -229,6 +244,7 @@ var resources = [
   {
     title: "Glansillagh Animal Rescue",
     description: "One of Cork's longest-running rescues, based in Glanmire. Cares for pets and farm animals.",
+    description_ga: "Ceann de na heagraíochtaí tarrthála is faide ar an bhfód i gCorcaigh, lonnaithe i nGleann Maghair. Tugann siad aire do pheataí agus d'ainmhithe feirme.",
     category: ["Dogs", "Cats", "Birds", "Small Animals", "Equines"],
     url: "https://www.facebook.com/glansillagh/",
     tags: ["Cork", "Munster", "Rescue"],
@@ -243,6 +259,7 @@ var resources = [
   {
     title: "Munster Lost & Found Pet Helpline",
     description: "Lists lost and found pets in Munster to help get them back to their owners.",
+    description_ga: "Foilsíonn siad liostaí de pheataí a chuaigh amú agus de pheataí a fuarthas i gCúige Mumhan, chun cabhrú leo filleadh ar a n-úinéirí.",
     category: ["Dogs", "Cats", "Birds", "Small Animals", "Equines"],
     url: "http://munsterlostandfound.com/",
     tags: ["Cork", "Munster", "Helpline"],
@@ -257,6 +274,7 @@ var resources = [
   {
     title: "The Donkey Sanctuary",
     description: "Takes in donkeys and mules, and rehomes some of them. Has an open farm in Liscarroll, Co. Cork.",
+    description_ga: "Glacann siad le hasail agus le miúileanna, agus faigheann siad baile nua do chuid acu. Tá feirm oscailte acu i Lios Cearúill, Contae Chorcaí.",
     category: "Equines",
     url: "https://www.thedonkeysanctuary.ie/",
     tags: ["Cork", "Munster", "Sanctuary"],
@@ -271,6 +289,7 @@ var resources = [
   {
     title: "Cork Dog Action Welfare Group (DAWG)",
     description: "Dog rescue in Cork since 2007, with its own sanctuary and a network of foster homes.",
+    description_ga: "Eagraíocht tarrthála madraí i gCorcaigh ó 2007. Tá a dtearmann féin acu, chomh maith le líonra bailte altrama.",
     category: "Dogs",
     url: "https://www.dogactionwelfaregroup.ie/",
     tags: ["Cork", "Munster", "Rescue"],
@@ -285,6 +304,7 @@ var resources = [
   {
     title: "West Cork Animal Welfare Group",
     description: "Rescues and rehomes dogs and cats in West Cork, with kennels near Rosscarbery. Cats mostly live in foster homes.",
+    description_ga: "Tarrthálann siad madraí agus cait in Iarthar Chorcaí agus faigheann siad baile nua dóibh. Tá conchróite acu gar do Ros Ó gCairbre. Is i mbailte altrama is mó a chónaíonn na cait.",
     category: ["Dogs", "Cats"],
     url: "https://westcorkanimals.com/",
     tags: ["Cork", "Munster", "Rescue"],
@@ -299,6 +319,7 @@ var resources = [
   {
     title: "H.A.R.T. (Homeless Animal Rescue Team)",
     description: "Volunteer rescue for dogs and cats in north Cork. Every animal lives in a foster home, as there's no shelter.",
+    description_ga: "Eagraíocht dheonach tarrthála do mhadraí agus do chait i dtuaisceart Chorcaí. Cónaíonn gach ainmhí i mbaile altrama, mar níl ionad dídine acu.",
     category: ["Dogs", "Cats"],
     url: "https://www.hart.ie/",
     tags: ["Cork", "Munster", "Rescue"],
@@ -313,6 +334,7 @@ var resources = [
   {
     title: "NSPCA Cork",
     description: "County branch of the Society for the Prevention of Cruelty to Animals (SPCA). Includes the NSPCA Mallow Equine Rescue Centre equine rescue facility specialising in horse and pony welfare.",
+    description_ga: "Brainse contae den Chumann um Fhóirithint ar Ainmhithe (SPCA). Cuid de is ea an NSPCA Mallow Equine Rescue Centre i Mala, ionad tarrthála a dhíríonn go speisialta ar leas capall agus capaillíní.",
     category: ["Dogs", "Cats"],
     url: "https://nspca.ie/",
     tags: ["Cork", "Munster", "SPCA", "Rescue"],
@@ -327,6 +349,7 @@ var resources = [
   {
     title: "Leinster Horse and Pony Rescue",
     description: "Rescues and rehomes horses and ponies. Based near Navan, Co. Meath.",
+    description_ga: "Tarrthálann siad capaill agus capaillíní agus faigheann siad baile nua dóibh. Tá siad lonnaithe gar don Uaimh, Contae na Mí.",
     category: "Equines",
     url: "https://www.leinsterhorseandponyrescue.com/",
     tags: ["Meath", "Leinster", "Rescue"],
@@ -341,6 +364,7 @@ var resources = [
   {
     title: "Dogs Aid Animal Sanctuary",
     description: "Volunteer-run dog sanctuary in Meakstown, Dublin 11, since 1987. Rehomes dogs and gives others a permanent home.",
+    description_ga: "Tearmann madraí faoi stiúir oibrithe deonacha i mBaile Maidheac, Baile Átha Cliath 11, ó 1987. Faigheann siad baile nua do mhadraí agus tugann siad baile buan do mhadraí eile.",
     category: "Dogs",
     url: "https://dogsaid.ie/",
     tags: ["Dublin", "Leinster", "Sanctuary"],
@@ -355,6 +379,7 @@ var resources = [
   {
     title: "Dogs Trust (ROI)",
     description: "Rehomes dogs from its centre in Finglas, Dublin. Also offers fostering and advice for dog owners.",
+    description_ga: "Faigheann siad baile nua do mhadraí óna n-ionad i bhFionnghlas, Baile Átha Cliath. Cuireann siad altramas agus comhairle d'úinéirí madraí ar fáil freisin.",
     category: "Dogs",
     url: "https://www.dogstrust.ie/",
     tags: ["Dublin", "Leinster", "Rescue"],
@@ -369,6 +394,7 @@ var resources = [
   {
     title: "Irish Blue Cross",
     description: "Runs low-cost vet clinics for dogs and cats, and a horse ambulance. Doesn't take in or rehome animals.",
+    description_ga: "Reáchtálann siad clinicí tréidliachta ar chostas íseal do mhadraí agus do chait, agus otharcharr do chapaill. Ní ghlacann siad le hainmhithe agus ní fhaigheann siad baile nua dóibh.",
     category: ["Dogs", "Cats", "Equines"],
     url: "https://www.bluecross.ie/",
     tags: ["Dublin", "Leinster", "National", "Welfare Organization"],
@@ -383,6 +409,7 @@ var resources = [
   {
     title: "National Society for Prevention of Cruelty to Animals (NSPCA)",
     description: "Ireland's national animal welfare charity, formed in 2025 when the Dublin SPCA and the ISPCA merged. Investigates cruelty and rehomes animals.",
+    description_ga: "Carthanas náisiúnta leasa ainmhithe na hÉireann, a bunaíodh in 2025 nuair a tháinig an Dublin SPCA agus an ISPCA le chéile. Fiosraíonn siad drochíde agus faigheann siad baile nua d'ainmhithe.",
     category: ["Dogs", "Cats", "Small Animals", "Equines"],
     url: "https://nspca.ie/",
     tags: ["Dublin", "Leinster", "National", "SPCA"],
@@ -397,6 +424,7 @@ var resources = [
   {
     title: "Rabbit Rescue Ireland",
     description: "Rescues and rehomes pet rabbits across Ireland.",
+    description_ga: "Tarrthálann siad coiníní peata ar fud na hÉireann agus faigheann siad baile nua dóibh.",
     category: "Small Animals",
     url: "https://www.instagram.com/rabbitrescueireland/",
     tags: ["Dublin", "Leinster", "National", "Rescue"],
@@ -411,6 +439,7 @@ var resources = [
   {
     title: "Hamster Info Ireland",
     description: "Rescues and rehomes hamsters, and publishes hamster care guides.",
+    description_ga: "Tarrthálann siad hamstair agus faigheann siad baile nua dóibh. Foilsíonn siad treoracha faoi aire a thabhairt do hamstair freisin.",
     category: "Small Animals",
     url: "https://hamsterinfoireland.ie/",
     tags: ["Dublin", "Leinster", "National", "Rescue", "Welfare Organization"],
@@ -425,6 +454,7 @@ var resources = [
   {
     title: "Hedgehog Rescue Dublin",
     description: "Treats around 400 sick and injured hedgehogs a year in Rush, Co. Dublin, and releases them back to the wild.",
+    description_ga: "Cuireann siad cóir leighis ar thart ar 400 gráinneog atá tinn nó gortaithe gach bliain sa Ros, Contae Bhaile Átha Cliath, agus scaoileann siad saor arís iad.",
     category: "Wildlife",
     url: "http://hedgehogrescuedublin.com/",
     tags: ["Dublin", "Leinster", "Rescue"],
@@ -439,6 +469,7 @@ var resources = [
   {
     title: "Pro Animale (Avalon)",
     description: "Irish branch of the German charity Pro Animale. Has run a greyhound sanctuary in Galway since 1998, and also looks after horses, donkeys and goats.",
+    description_ga: "Brainse Éireannach den charthanas Gearmánach Pro Animale. Tá tearmann do chúnna á reáchtáil acu i nGaillimh ó 1998, agus tugann siad aire do chapaill, d'asail agus do ghabhair freisin.",
     category: ["Dogs", "Cats", "Equines"],
     url: "https://pro-animale.de/pro-animale-international/irland/?lang=en",
     tags: ["Galway", "Connacht", "Shelter"],
@@ -453,6 +484,7 @@ var resources = [
   {
     title: "Galway SPCA",
     description: "Independent charity that rehomes dogs, cats and small animals. Has kennels in Killimor and a cattery in Briarhill.",
+    description_ga: "Carthanas neamhspleách a fhaigheann baile nua do mhadraí, do chait agus d'ainmhithe beaga. Tá conchróite acu i gCill Íomair agus catlann i gceantar Briarhill.",
     category: ["Dogs", "Cats", "Small Animals"],
     url: "https://www.gspca.ie/",
     tags: ["Galway", "Connacht", "SPCA"],
@@ -467,6 +499,7 @@ var resources = [
   {
     title: "MADRA Dog Rescue & Adoption",
     description: "Dog rescue in Camus, Connemara. Fosters and rehomes dogs, runs a free neutering scheme and has a shop in Moycullen.",
+    description_ga: "Eagraíocht tarrthála madraí i gCamas, Conamara. Cuireann siad madraí ar altramas agus faigheann siad baile nua dóibh. Tá scéim neodraithe saor in aisce acu agus siopa i Maigh Cuilinn.",
     category: "Dogs",
     url: "https://www.madra.ie/",
     tags: ["Galway", "Connacht", "Rescue"],
@@ -481,6 +514,7 @@ var resources = [
   {
     title: "Galway & Claddagh Swan Rescue",
     description: "Rescues injured swans and other wild birds in Galway.",
+    description_ga: "Tarrthálann siad ealaí gortaithe agus éin fhiáine eile i nGaillimh.",
     category: "Wildlife",
     url: "https://www.facebook.com/Galway-Claddagh-Swan-Rescue-178333208878301/",
     tags: ["Galway", "Connacht", "Rescue"],
@@ -495,6 +529,7 @@ var resources = [
   {
     title: "The Barn Owl Project",
     description: "Puts up nest boxes for barn owls across Ireland and monitors them. Injured owls are passed to a wildlife rehabilitator.",
+    description_ga: "Cuireann siad boscaí neadaireachta do scréachóga reilige in airde ar fud na hÉireann agus déanann siad monatóireacht orthu. Cuirtear scréachóga gortaithe ar aghaidh chuig duine a athshlánaíonn ainmhithe fiáine.",
     category: "Wildlife",
     url: "https://www.thebarnowlproject.ie/",
     tags: ["Galway", "Connacht", "National", "Rescue"],
@@ -509,6 +544,7 @@ var resources = [
   {
     title: "Animal Help Net Kerry",
     description: "Volunteer network providing animal rescue and welfare assistance throughout Kerry.",
+    description_ga: "Líonra oibrithe deonacha a tharrthálann ainmhithe agus a chabhraíonn leo ar fud Chiarraí.",
     category: ["Dogs", "Cats"],
     url: "https://www.facebook.com/animalhelpnetkerry",
     tags: ["Kerry", "Munster", "Rescue"],
@@ -523,6 +559,7 @@ var resources = [
   {
     title: "Kerry SPCA",
     description: "Independent charity with a shelter in Tralee, since 1960. Rehomes dogs and cats, and follows up reports of cruelty.",
+    description_ga: "Carthanas neamhspleách a bhfuil dídean ainmhithe aige i dTrá Lí ó 1960. Faigheann siad baile nua do mhadraí agus do chait, agus fiosraíonn siad tuairiscí faoi dhrochíde.",
     category: ["Dogs", "Cats"],
     url: "https://www.kerryspca.org/",
     tags: ["Kerry", "Munster", "SPCA"],
@@ -537,6 +574,7 @@ var resources = [
   {
     title: "Animal Haven Ireland",
     description: "Rescues and rehomes dogs and cats, with kennels in Dysart, Co. Roscommon. Also cares for horses, goats, hens and rabbits in Castleisland, Co. Kerry.",
+    description_ga: "Tarrthálann siad madraí agus cait agus faigheann siad baile nua dóibh. Tá conchróite acu sa Díseart, Contae Ros Comáin. Tugann siad aire do chapaill, do ghabhair, do chearca agus do choiníní in Oileán Ciarraí, Contae Chiarraí, freisin.",
     category: ["Dogs", "Cats", "Birds"],
     url: "https://animalhavenire.com/",
     tags: ["Kerry", "Munster", "Rescue"],
@@ -551,6 +589,7 @@ var resources = [
   {
     title: "Sera Husky & Animal Rescue",
     description: "Husky and animal rescue organisation.",
+    description_ga: "Eagraíocht tarrthála do huscaithe agus d'ainmhithe eile.",
     category: "Dogs",
     url: "https://serahuskyrescue.com/",
     tags: ["Kerry", "Munster", "Rescue"],
@@ -565,6 +604,7 @@ var resources = [
   {
     title: "Miraclehill Microsanctuary",
     description: "Small-scale sanctuary providing individualised care for rescued farm and companion animals.",
+    description_ga: "Tearmann ar scála beag a thugann cúram ar leith do gach ainmhí feirme agus do gach peata a tharrthálann siad.",
     category: ["Dogs", "Cats", "Birds", "Small Animals"],
     url: "https://www.instagram.com/miraclehill___sanctuary/",
     tags: ["Kerry", "Munster", "Rescue", "Sanctuary"],
@@ -579,6 +619,7 @@ var resources = [
   {
     title: "Kildare Animal Foundation",
     description: "Shelter in Kildare town that rehomes dogs, cats and small animals.",
+    description_ga: "Dídean ainmhithe i mbaile Chill Dara a fhaigheann baile nua do mhadraí, do chait agus d'ainmhithe beaga.",
     category: ["Dogs", "Cats", "Small Animals"],
     url: "https://animalfoundation.ie/",
     tags: ["Kildare", "Leinster", "Shelter"],
@@ -593,6 +634,7 @@ var resources = [
   {
     title: "Little Hill Animal Rescue",
     description: "No-kill sanctuary in Kildare for dogs, cats, horses, goats, sheep and poultry. Also rehomes hens from egg farms.",
+    description_ga: "Tearmann i gCill Dara do mhadraí, do chait, do chapaill, do ghabhair, do chaoirigh agus d'éanlaith chlóis. Ní chuireann siad ainmhithe chun suain gan gá. Faigheann siad baile nua do chearca ó fheirmeacha uibheacha freisin.",
     category: ["Dogs", "Cats", "Birds", "Small Animals", "Equines"],
     url: "https://littlehillanimalrescue.ie/",
     tags: ["Kildare", "Leinster", "Sanctuary"],
@@ -607,6 +649,7 @@ var resources = [
   {
     title: "Kildare and West Wicklow SPCA",
     description: "Independent charity with a shelter near Newbridge. Fosters and rehomes dogs and cats, and neuters feral cats.",
+    description_ga: "Carthanas neamhspleách a bhfuil dídean ainmhithe aige gar do Dhroichead Nua. Cuireann siad madraí agus cait ar altramas agus faigheann siad baile nua dóibh. Neodraíonn siad cait fhiáine freisin.",
     category: ["Dogs", "Cats"],
     url: "https://kwwspca.ie/",
     tags: ["Kildare", "Wicklow", "Leinster", "SPCA"],
@@ -621,6 +664,7 @@ var resources = [
   {
     title: "My Lovely Horse Rescue",
     description: "Rescues horses, ponies and donkeys, and also takes in pigs, goats, dogs and cats. Has three rescue farms.",
+    description_ga: "Tarrthálann siad capaill, capaillíní agus asail, agus glacann siad le muca, gabhair, madraí agus cait freisin. Tá trí fheirm tharrthála acu.",
     category: ["Dogs", "Cats", "Equines"],
     url: "https://www.mylovelyhorserescue.com/",
     tags: ["Kildare", "Leinster", "Rescue", "Sanctuary"],
@@ -635,6 +679,7 @@ var resources = [
   {
     title: "Carlow Kilkenny Dog Shelter",
     description: "Council dog shelter in Paulstown for Carlow and Kilkenny. Visits by appointment.",
+    description_ga: "Dídean madraí na comhairle i mBaile Phóil, a fhreastalaíonn ar Cheatharlach agus ar Chill Chainnigh. Ní mór coinne a dhéanamh roimh ré.",
     category: "Dogs",
     url: "https://kilkennycoco.ie/eng/services/environment/veterinary_service/carlow-kilkenny-dog-shelter",
     tags: ["Carlow", "Kilkenny", "Leinster", "Municipal Animal Control"],
@@ -649,6 +694,7 @@ var resources = [
   {
     title: "Kilkenny SPCA",
     description: "County branch of the Society for the Prevention of Cruelty to Animals (SPCA), working to prevent animal cruelty and promote welfare through rescue, rehabilitation, and rehoming services.",
+    description_ga: "Brainse contae den Chumann um Fhóirithint ar Ainmhithe (SPCA). Oibríonn siad chun drochíde d'ainmhithe a chosc agus leas ainmhithe a chur chun cinn trí ainmhithe a tharrtháil agus a athshlánú, agus trí bhaile nua a fháil dóibh.",
     category: ["Dogs", "Cats"],
     url: "https://www.kilkennyspca.ie/",
     tags: ["Kilkenny", "Leinster", "SPCA"],
@@ -663,6 +709,7 @@ var resources = [
   {
     title: "Cara Rescue Dogs",
     description: "Dog rescue set up in 2011. Dogs and puppies stay in foster homes across Leinster until they're adopted.",
+    description_ga: "Eagraíocht tarrthála madraí a bunaíodh in 2011. Fanann madraí agus coileáin i mbailte altrama ar fud Chúige Laighean go dtí go n-uchtaítear iad.",
     category: "Dogs",
     url: "https://www.cararescuedogs.ie/",
     tags: ["Laois", "Leinster", "Rescue"],
@@ -677,6 +724,7 @@ var resources = [
   {
     title: "Husky Rescue Ireland",
     description: "Rescues and rehomes huskies and akitas across Ireland. Based in Cullahill, Co. Laois.",
+    description_ga: "Tarrthálann siad huscaithe agus madraí Akita ar fud na hÉireann agus faigheann siad baile nua dóibh. Tá siad lonnaithe sa Chúlchoill, Contae Laoise.",
     category: "Dogs",
     url: "https://www.huskyrescueireland.ie/",
     tags: ["Laois", "Leinster", "National", "Rescue"],
@@ -691,6 +739,7 @@ var resources = [
   {
     title: "Laois SPCA",
     description: "Independent charity that fosters and rehomes dogs, cats and small animals. Neuters feral cats and has a shop in Portlaoise.",
+    description_ga: "Carthanas neamhspleách a chuireann madraí, cait agus ainmhithe beaga ar altramas agus a fhaigheann baile nua dóibh. Neodraíonn siad cait fhiáine agus tá siopa acu i bPort Laoise.",
     category: ["Dogs", "Cats", "Small Animals"],
     url: "https://lspca.ie/",
     tags: ["Laois", "Leinster", "SPCA"],
@@ -705,6 +754,7 @@ var resources = [
   {
     title: "Leitrim Animal Welfare",
     description: "No-kill rescue for dogs and cats since 1997. Also runs Leitrim's dog pound.",
+    description_ga: "Eagraíocht tarrthála do mhadraí agus do chait ó 1997. Ní chuireann siad ainmhithe chun suain gan gá. Reáchtálann siad póna madraí Liatroma freisin.",
     category: ["Dogs", "Cats"],
     url: "https://leitrimanimalwelfare.weebly.com/",
     tags: ["Leitrim", "Connacht", "Rescue"],
@@ -719,6 +769,7 @@ var resources = [
   {
     title: "Limerick Animal Welfare",
     description: "No-kill sanctuary in Kilfinane since 1983. Rescues and rehomes dogs, cats, horses, goats, rabbits and chickens.",
+    description_ga: "Tearmann i gCill Fhíonáin ó 1983. Ní chuireann siad ainmhithe chun suain gan gá. Tarrthálann siad madraí, cait, capaill, gabhair, coiníní agus sicíní agus faigheann siad baile nua dóibh.",
     category: ["Dogs", "Cats", "Birds", "Small Animals", "Equines"],
     url: "https://www.limerickanimalwelfare.com/",
     tags: ["Limerick", "Munster", "Sanctuary"],
@@ -733,6 +784,7 @@ var resources = [
   {
     title: "Limerick Dog Shelter",
     description: "Limerick council's dog shelter in Mungret. Reunites lost dogs with their owners and finds homes for others.",
+    description_ga: "Dídean madraí Chomhairle Cathrach agus Contae Luimnigh i Mungairit. Cuireann siad madraí a chuaigh amú ar ais chuig a n-úinéirí agus faigheann siad baile do mhadraí eile.",
     category: "Dogs",
     url: "https://www.facebook.com/LimerickDogShelter1/",
     tags: ["Limerick", "Munster", "Shelter"],
@@ -747,6 +799,7 @@ var resources = [
   {
     title: "Bat Rehabilitation Ireland",
     description: "Cares for injured bats from all over Ireland. Based in Bruree, Co. Limerick, with a branch in Dublin.",
+    description_ga: "Tugann siad aire d'ialtóga gortaithe as gach cearn d'Éirinn. Tá siad lonnaithe i mBrú Rí, Contae Luimnigh, agus tá brainse acu i mBaile Átha Cliath.",
     category: "Wildlife",
     url: "https://batrehabilitationireland.ie/#",
     tags: ["Limerick", "Munster", "National", "Welfare Organization"],
@@ -761,6 +814,7 @@ var resources = [
   {
     title: "Longford Dog Pound",
     description: "Longford County Council's dog pound. Visits by appointment. Doesn't take surrendered dogs.",
+    description_ga: "Póna madraí Chomhairle Contae an Longfoirt. Ní mór coinne a dhéanamh roimh ré. Ní ghlacann siad le madraí atá á dtabhairt suas ag a n-úinéirí.",
     category: "Dogs",
     url: "https://www.longfordcoco.ie/services/environment/animal-welfare-and-veterinary/longford-dog-pound/",
     tags: ["Longford", "Leinster", "Municipal Animal Control"],
@@ -775,6 +829,7 @@ var resources = [
   {
     title: "Louth SPCA",
     description: "Independent charity that rescues and rehomes dogs and cats in Louth, with its own kennels.",
+    description_ga: "Carthanas neamhspleách a tharrthálann madraí agus cait i Lú agus a fhaigheann baile nua dóibh. Tá a gconchróite féin acu.",
     category: ["Dogs", "Cats"],
     url: "https://www.louthspca.ie/",
     tags: ["Louth", "Leinster", "SPCA"],
@@ -789,6 +844,7 @@ var resources = [
   {
     title: "Drogheda Animal Rescue",
     description: "Volunteer-run rescue in Drogheda. Dogs and cats stay in foster homes until they're adopted.",
+    description_ga: "Eagraíocht dheonach tarrthála i nDroichead Átha. Fanann madraí agus cait i mbailte altrama go dtí go n-uchtaítear iad.",
     category: ["Dogs", "Cats"],
     url: "https://www.facebook.com/DroghedaAnimalRescue/",
     tags: ["Louth", "Leinster", "Rescue"],
@@ -803,6 +859,7 @@ var resources = [
   {
     title: "Louth County Council Animal Pound",
     description: "Louth County Council's dog pound, in Dromiskin near Dundalk.",
+    description_ga: "Póna madraí Chomhairle Contae Lú, i nDroim Ineasclainn gar do Dhún Dealgan.",
     category: "Dogs",
     url: "https://www.louthcoco.ie/en/services/dog-pound/",
     tags: ["Louth", "Leinster", "Municipal Animal Control"],
@@ -817,6 +874,7 @@ var resources = [
   {
     title: "Dundalk Dog Rescue",
     description: "Takes dogs from pounds that are due to be put down and finds them homes. Has its own kennels and foster homes.",
+    description_ga: "Glacann siad le madraí atá le cur chun suain i bpónaí madraí agus faigheann siad baile dóibh. Tá a gconchróite féin agus bailte altrama acu.",
     category: "Dogs",
     url: "https://www.dundalkdogrescue.ie/",
     tags: ["Louth", "Leinster", "Rescue"],
@@ -831,6 +889,7 @@ var resources = [
   {
     title: "Bat Conservation Ireland",
     description: "Monitors and protects Ireland's bats and teaches people about them. Doesn't take in injured bats.",
+    description_ga: "Déanann siad monatóireacht ar ialtóga na hÉireann, cosnaíonn siad iad agus múineann siad daoine fúthu. Ní ghlacann siad le hialtóga gortaithe.",
     category: "Wildlife",
     url: "https://www.batconservationireland.org/",
     tags: ["National", "Wildlife Foundation"],
@@ -845,6 +904,7 @@ var resources = [
   {
     title: "Mayo SPCA",
     description: "County branch of the Society for the Prevention of Cruelty to Animals (SPCA), working to prevent animal cruelty and promote welfare through rescue, rehabilitation, and rehoming services.",
+    description_ga: "Brainse contae den Chumann um Fhóirithint ar Ainmhithe (SPCA). Oibríonn siad chun drochíde d'ainmhithe a chosc agus leas ainmhithe a chur chun cinn trí ainmhithe a tharrtháil agus a athshlánú, agus trí bhaile nua a fháil dóibh.",
     category: ["Dogs", "Cats"],
     url: "https://mayospca.ie/",
     tags: ["Mayo", "Connacht", "SPCA"],
@@ -859,6 +919,7 @@ var resources = [
   {
     title: "North West SPCA (NWSPCA)",
     description: "Regional branch of the Society for the Prevention of Cruelty to Animals (SPCA), working to prevent animal cruelty and promote welfare through rescue, rehabilitation, and rehoming services.",
+    description_ga: "Brainse réigiúnach den Chumann um Fhóirithint ar Ainmhithe (SPCA). Oibríonn siad chun drochíde d'ainmhithe a chosc agus leas ainmhithe a chur chun cinn trí ainmhithe a tharrtháil agus a athshlánú, agus trí bhaile nua a fháil dóibh.",
     category: ["Dogs", "Cats"],
     url: "https://nwspcaballina.ie/",
     tags: ["Mayo", "Connacht", "SPCA"],
@@ -873,6 +934,7 @@ var resources = [
   {
     title: "Ainmhithe Animal Rescue",
     description: "Small independent sanctuary in Mayo, caring for abandoned and neglected animals since 1998. Has dogs for rehoming.",
+    description_ga: "Tearmann beag neamhspleách i Maigh Eo atá ag obair ó 1998. Tugann siad aire d'ainmhithe tréigthe agus d'ainmhithe a ndearnadh faillí iontu. Tá madraí acu atá ag lorg baile nua.",
     category: ["Dogs", "Cats"],
     url: "https://ainmhitheanimalrescue.com/",
     tags: ["Mayo", "Connacht", "Sanctuary"],
@@ -887,6 +949,7 @@ var resources = [
   {
     title: "Dogs In Distress",
     description: "Volunteer-run dog rescue since 2001. Dogs live in foster homes until they're adopted.",
+    description_ga: "Eagraíocht dheonach tarrthála madraí atá ag obair ó 2001. Cónaíonn na madraí i mbailte altrama go dtí go n-uchtaítear iad.",
     category: "Dogs",
     url: "https://dogsindistress.org/",
     tags: ["Meath", "Leinster", "Rescue"],
@@ -901,6 +964,7 @@ var resources = [
   {
     title: "Last Hope",
     description: "Foster-based rescue for dogs, cats and rabbits, since 2004. Also neuters feral cats and offers discounted cat neutering.",
+    description_ga: "Eagraíocht tarrthála do mhadraí, do chait agus do choiníní ó 2004. Fanann na hainmhithe i mbailte altrama. Neodraíonn siad cait fhiáine freisin, agus cuireann siad neodrú cat ar fáil ar lascaine.",
     category: ["Dogs", "Cats", "Small Animals"],
     url: "https://www.lasthope.ie/",
     tags: ["Meath", "Leinster", "Rescue"],
@@ -915,6 +979,7 @@ var resources = [
   {
     title: "Dog Rescue Coolronan",
     description: "Rural dog rescue facility providing care and rehoming services in the Coolronan area.",
+    description_ga: "Ionad tarrthála madraí faoin tuath i gceantar Coolronan. Tugann siad aire do mhadraí agus faigheann siad baile nua dóibh.",
     category: "Dogs",
     url: "https://www.facebook.com/Dog-rescue-coolronan-194926250542751/",
     tags: ["Meath", "Leinster", "Rescue"],
@@ -929,6 +994,7 @@ var resources = [
   {
     title: "Royal Dog Rescue",
     description: "Saves dogs at risk of being put down in the Meath, Cavan and Westmeath pounds, and finds them homes.",
+    description_ga: "Sábhálann siad madraí a d'fhéadfaí a chur chun suain i bpónaí madraí na Mí, an Chabháin agus na hIarmhí, agus faigheann siad baile dóibh.",
     category: "Dogs",
     url: "https://www.facebook.com/Royaldogrescue/",
     tags: ["Meath", "Leinster", "Rescue"],
@@ -943,6 +1009,7 @@ var resources = [
   {
     title: "Carrick Dog Shelter",
     description: "Monaghan County Council's dog pound in Carrickmacross. Reunites lost dogs with their owners and rehomes the rest.",
+    description_ga: "Póna madraí Chomhairle Contae Mhuineacháin i gCarraig Mhachaire Rois. Cuireann siad madraí a chuaigh amú ar ais chuig a n-úinéirí agus faigheann siad baile nua don chuid eile.",
     category: "Dogs",
     url: "https://www.facebook.com/p/Carrick-Dog-Shelter-100064583499517/",
     tags: ["Monaghan", "Ulster", "Municipal Animal Control"],
@@ -957,6 +1024,7 @@ var resources = [
   {
     title: "Offaly SPCA",
     description: "Fosters and rehomes dogs and cats in Offaly, as it has no shelter. Also subsidises neutering.",
+    description_ga: "Cuireann siad madraí agus cait in Uíbh Fhailí ar altramas, mar níl ionad dídine acu, agus faigheann siad baile nua dóibh. Fóirdheonaíonn siad neodrú freisin.",
     category: ["Dogs", "Cats"],
     url: "https://offalyspca.com/",
     tags: ["Offaly", "Leinster", "SPCA"],
@@ -971,6 +1039,7 @@ var resources = [
   {
     title: "Offaly Dog Pound",
     description: "Official county dog pound providing stray dog services and adoption opportunities.",
+    description_ga: "Póna madraí oifigiúil an chontae. Cuireann siad seirbhísí do mhadraí seachráin agus deiseanna uchtaithe ar fáil.",
     category: "Dogs",
     url: "https://www.offaly.ie/dog-shelter/",
     tags: ["Offaly", "Leinster", "Municipal Animal Control"],
@@ -985,6 +1054,7 @@ var resources = [
   {
     title: "Mastiffs for Adoption in Ireland",
     description: "Finds homes for mastiffs and mastiff crosses.",
+    description_ga: "Faigheann siad baile do mhaistíní agus do chrosphóir maistín.",
     category: "Dogs",
     url: "https://www.facebook.com/Mastiffs-for-Adoption-in-Ireland-250152005375312/",
     tags: ["Offaly", "Leinster", "Rescue"],
@@ -999,6 +1069,7 @@ var resources = [
   {
     title: "Roscommon SPCA",
     description: "Independent, volunteer-run charity that rescues, fosters and rehomes dogs and cats in Roscommon.",
+    description_ga: "Carthanas neamhspleách faoi stiúir oibrithe deonacha. Tarrthálann siad madraí agus cait i Ros Comáin, cuireann siad ar altramas iad agus faigheann siad baile nua dóibh.",
     category: ["Dogs", "Cats"],
     url: "https://roscommonspca.ie/",
     tags: ["Roscommon", "Connacht", "SPCA"],
@@ -1013,6 +1084,7 @@ var resources = [
   {
     title: "Fairyglen Community Animal Sanctuary",
     description: "Volunteer-run sanctuary in Arigna, Co. Roscommon, that rescues and rehomes cats and dogs.",
+    description_ga: "Tearmann faoi stiúir oibrithe deonacha san Airgnigh, Contae Ros Comáin, a tharrthálann cait agus madraí agus a fhaigheann baile nua dóibh.",
     category: ["Dogs", "Cats", "Equines"],
     url: "https://www.facebook.com/FairyglenCommunityAnimalSanctuary/",
     tags: ["Roscommon", "Connacht", "Rescue"],
@@ -1027,6 +1099,7 @@ var resources = [
   {
     title: "Roscommon Dog Pound",
     description: "County dog pound providing official stray dog collection and rehoming services.",
+    description_ga: "Póna madraí an chontae. Is seirbhís oifigiúil é a bhailíonn madraí seachráin agus a fhaigheann baile nua dóibh.",
     category: "Dogs",
     url: "https://www.facebook.com/p/Roscommon-Dog-Shelter-100066595573165/",
     tags: ["Roscommon", "Connacht", "Municipal Animal Control"],
@@ -1041,6 +1114,7 @@ var resources = [
   {
     title: "Sligo Dog Shelter",
     description: "Sligo County Council's dog shelter. Unclaimed dogs are rehomed through Dogs Trust.",
+    description_ga: "Dídean madraí Chomhairle Contae Shligigh. Is trí Dogs Trust a fhaightear baile nua do mhadraí nach n-éilítear.",
     category: "Dogs",
     url: "https://www.sligococo.ie/Environment/ControlofAnimals/AdoptaDog-SligoDogShelter/",
     tags: ["Sligo", "Connacht", "Municipal Animal Control"],
@@ -1055,6 +1129,7 @@ var resources = [
   {
     title: "PAWS Animal Rescue",
     description: "Takes in dogs from council pounds and rehomes them. Based near Mullinahone, Co. Tipperary, since 1997. Visits by appointment.",
+    description_ga: "Glacann siad le madraí ó phónaí madraí na gcomhairlí agus faigheann siad baile nua dóibh. Tá siad lonnaithe gar do Mhuileann na hUamhan, Contae Thiobraid Árann, ó 1997. Ní mór coinne a dhéanamh roimh ré.",
     category: "Dogs",
     url: "https://www.paws.ie/",
     tags: ["Tipperary", "Munster", "Rescue"],
@@ -1069,6 +1144,7 @@ var resources = [
   {
     title: "Mo Chara Animal Rescue",
     description: "Animal rescue helping dogs find safe, permanent homes.",
+    description_ga: "Eagraíocht tarrthála ainmhithe a chabhraíonn le madraí baile sábháilte buan a fháil.",
     category: "Dogs",
     url: "https://www.facebook.com/mocharaanimalrescue/",
     tags: ["Tipperary", "Munster", "Rescue"],
@@ -1083,6 +1159,7 @@ var resources = [
   {
     title: "Waterford Animal Welfare",
     description: "Rescues and rehomes animals in Waterford, with a 24-hour emergency service. Also treats wildlife and releases it.",
+    description_ga: "Tarrthálann siad ainmhithe i bPort Láirge agus faigheann siad baile nua dóibh. Tá seirbhís éigeandála 24 uair an chloig acu. Cuireann siad cóir leighis ar ainmhithe fiáine freisin agus scaoileann siad saor arís iad.",
     category: ["Dogs", "Cats", "Wildlife"],
     url: "https://www.waterfordanimalwelfare.com/",
     tags: ["Waterford", "Munster", "Rescue"],
@@ -1097,6 +1174,7 @@ var resources = [
   {
     title: "NSPCA Waterford",
     description: "Part of the National SPCA (NSPCA). Rescues and rehomes animals from its centre on Upper Yellow Road, Waterford.",
+    description_ga: "Cuid den Chumann Náisiúnta um Fhóirithint ar Ainmhithe (NSPCA). Tarrthálann siad ainmhithe agus faigheann siad baile nua dóibh óna n-ionad ar an Upper Yellow Road, Port Láirge.",
     category: ["Dogs", "Cats"],
     url: "https://www.instagram.com/nspca_waterford/",
     tags: ["Waterford", "Munster", "SPCA"],
@@ -1111,6 +1189,7 @@ var resources = [
   {
     title: "Westmeath SPCA *",
     description: "County branch of the Society for the Prevention of Cruelty to Animals (SPCA), working to prevent animal cruelty and promote welfare through rescue, rehabilitation, and rehoming services.",
+    description_ga: "Brainse contae den Chumann um Fhóirithint ar Ainmhithe (SPCA). Oibríonn siad chun drochíde d'ainmhithe a chosc agus leas ainmhithe a chur chun cinn trí ainmhithe a tharrtháil agus a athshlánú, agus trí bhaile nua a fháil dóibh.",
     category: ["Dogs", "Cats"],
     url: "https://westmeathspca.wordpress.com/",
     tags: ["Westmeath", "Leinster", "SPCA"],
@@ -1125,6 +1204,7 @@ var resources = [
   {
     title: "Westmeath Dog Pound",
     description: "County council dog control facility providing stray dog services.",
+    description_ga: "Ionad rialaithe madraí na comhairle contae, a chuireann seirbhísí do mhadraí seachráin ar fáil.",
     category: "Dogs",
     url: "https://www.westmeathcoco.ie/en/ourservices/environment/animalwelfareveterinaryservices/dogcontrol/",
     tags: ["Westmeath", "Leinster", "Municipal Animal Control"],
@@ -1139,6 +1219,7 @@ var resources = [
   {
     title: "Wexford SPCA",
     description: "County branch of the Society for the Prevention of Cruelty to Animals (SPCA), working to prevent animal cruelty and promote welfare through rescue, rehabilitation, and rehoming services.",
+    description_ga: "Brainse contae den Chumann um Fhóirithint ar Ainmhithe (SPCA). Oibríonn siad chun drochíde d'ainmhithe a chosc agus leas ainmhithe a chur chun cinn trí ainmhithe a tharrtháil agus a athshlánú, agus trí bhaile nua a fháil dóibh.",
     category: ["Dogs", "Cats"],
     url: "https://wexfordspca.ie/",
     tags: ["Wexford", "Leinster", "SPCA"],
@@ -1153,6 +1234,7 @@ var resources = [
   {
     title: "Seal Rescue Ireland",
     description: "Rescues sick and injured seals, treats them and releases them back to the sea. Has a visitor centre in Courtown, Co. Wexford.",
+    description_ga: "Tarrthálann siad rónta tinne agus rónta gortaithe, cuireann siad cóir leighis orthu agus scaoileann siad ar ais san fharraige iad. Tá ionad cuairteoirí acu i gCuan Bhaile na Cúirte, Contae Loch Garman.",
     category: "Wildlife",
     url: "https://www.sealrescueireland.org/",
     tags: ["Wexford", "Leinster", "Wildlife Foundation", "Rescue"],
@@ -1167,6 +1249,7 @@ var resources = [
   {
     title: "Monkey Sanctuary Ireland *",
     description: "**This group does not have recent online activity - they might not be currently active.** Primate sanctuary providing care for rescued exotic animals.",
+    description_ga: "**Ní raibh aon ghníomhaíocht ar líne ag an ngrúpa seo le déanaí, agus seans nach bhfuil siad gníomhach faoi láthair.** Tearmann príomhach a thugann aire d'ainmhithe coimhthíocha a tarrtháladh.",
     category: "Wildlife",
     url: "http://www.monkeysanctuary.com/main.htm",
     tags: ["Wicklow", "Leinster", "Wildlife Foundation", "Sanctuary"],
@@ -1181,6 +1264,7 @@ var resources = [
   {
     title: "Irish Horse Welfare Trust (IHWT)",
     description: "Rehabilitates and rehomes horses, including thoroughbreds, at its centre in Woodenbridge, Co. Wicklow.",
+    description_ga: "Athshlánaíonn siad capaill, lena n-áirítear capaill folaíochta, agus faigheann siad baile nua dóibh. Tá a n-ionad sa Droichead Adhmaid, Contae Chill Mhantáin.",
     category: "Equines",
     url: "https://ihwt.ie/",
     tags: ["Wicklow", "Leinster", "Welfare Organization"],
@@ -1195,6 +1279,7 @@ var resources = [
   {
     title: "ASH Animal Rescue",
     description: "No-kill sanctuary in Rathdangan, Co. Wicklow, since 1990. Animals that can't be rehomed stay for life.",
+    description_ga: "Tearmann i Ráth Daingin, Contae Chill Mhantáin, ó 1990. Ní chuireann siad ainmhithe chun suain gan gá. Fanann ainmhithe nach féidir baile nua a fháil dóibh ann ar feadh a saoil.",
     category: ["Dogs", "Cats", "Small Animals"],
     url: "https://www.ashanimalrescue.com/",
     tags: ["Wicklow", "Leinster", "Rescue"],
@@ -1209,6 +1294,7 @@ var resources = [
   {
     title: "NSPCA Wicklow",
     description: "County branch of the Society for the Prevention of Cruelty to Animals (SPCA), working to prevent animal cruelty and promote welfare through rescue, rehabilitation, and rehoming services.",
+    description_ga: "Brainse contae den Chumann um Fhóirithint ar Ainmhithe (SPCA). Oibríonn siad chun drochíde d'ainmhithe a chosc agus leas ainmhithe a chur chun cinn trí ainmhithe a tharrtháil agus a athshlánú, agus trí bhaile nua a fháil dóibh.",
     category: ["Dogs", "Cats"],
     url: "https://nspca.ie/",
     tags: ["Wicklow", "Leinster", "SPCA"],
@@ -1223,6 +1309,7 @@ var resources = [
   {
     title: "Cats Trust",
     description: "Rescues, fosters and rehomes cats in Co. Wicklow, and neuters feral cats.",
+    description_ga: "Tarrthálann siad cait i gContae Chill Mhantáin, cuireann siad ar altramas iad agus faigheann siad baile nua dóibh. Neodraíonn siad cait fhiáine freisin.",
     category: "Cats",
     url: "https://catstrust.ie/",
     tags: ["Wicklow", "Leinster", "Rescue"],
@@ -1237,6 +1324,7 @@ var resources = [
   {
     title: "Parrot Rescue Ireland",
     description: "Sanctuary for unwanted and neglected parrots, which also finds them new homes.",
+    description_ga: "Tearmann do phearóidí nach bhfuil ag teastáil nó a ndearnadh faillí iontu. Faigheann siad baile nua dóibh freisin.",
     category: "Birds",
     url: "https://www.facebook.com/parrotrescueireland/",
     tags: ["Sligo", "Connacht", "Rescue"],
@@ -1251,6 +1339,7 @@ var resources = [
   {
     title: "Kildare Wildlife Rescue",
     description: "Volunteer-run charity organisation dedicated to the rescue, rehabilitation, and return of injured, sick and orphaned wildlife.",
+    description_ga: "Carthanas faoi stiúir oibrithe deonacha a tharrthálann ainmhithe fiáine atá gortaithe, tinn nó ina ndílleachtaí, a athshlánaíonn iad agus a scaoileann saor arís iad.",
     category: "Wildlife",
     url: "https://www.kwr.ie",
     tags: ["Kildare", "Leinster", "Rescue"],
@@ -1265,6 +1354,7 @@ var resources = [
   {
     title: "Louth Barn Owl Project",
     description: "Volunteer project to help increase Barn Owl numbers in Co. Louth, Ireland.",
+    description_ga: "Tionscadal deonach chun cabhrú le líon na scréachóg reilige i gContae Lú a mhéadú.",
     category: "Wildlife",
     url: "https://louthbarnowls.wixsite.com/website",
     tags: ["Louth", "Leinster", "Rescue"],
@@ -1279,6 +1369,7 @@ var resources = [
   {
     title: "The Haven Rescue",
     description: "Foster-based dog rescue in Co. Tipperary. Rehomes dogs in Ireland, the UK, Germany and the US.",
+    description_ga: "Eagraíocht tarrthála madraí i gContae Thiobraid Árann a choinníonn madraí i mbailte altrama. Faigheann siad baile nua dóibh in Éirinn, sa Ríocht Aontaithe, sa Ghearmáin agus sna Stáit Aontaithe.",
     category: "Dogs",
     url: "https://www.facebook.com/theHavenRescu/",
     tags: ["Tipperary", "Munster", "Rescue"],
@@ -1293,6 +1384,7 @@ var resources = [
   {
     title: "Wicklow Animal Welfare",
     description: "No-kill rescue in Rathdrum, Co. Wicklow, that rehomes dogs and horses.",
+    description_ga: "Eagraíocht tarrthála i Ráth Droma, Contae Chill Mhantáin, a fhaigheann baile nua do mhadraí agus do chapaill. Ní chuireann siad ainmhithe chun suain gan gá.",
     category: ["Dogs", "Equines"],
     url: "https://wicklowanimalwelfare.ie/",
     tags: ["Wicklow", "Leinster", "Rescue"],
@@ -1307,6 +1399,7 @@ var resources = [
   {
     title: "Wildlife Rescue Cork",
     description: "Rescues injured and orphaned wild animals in Cork and nearby counties, and releases them once they recover.",
+    description_ga: "Tarrthálann siad ainmhithe fiáine atá gortaithe nó ina ndílleachtaí i gCorcaigh agus sna contaetha máguaird, agus scaoileann siad saor iad nuair a thagann biseach orthu.",
     category: "Wildlife",
     url: "https://wildliferescuecork.com/",
     tags: ["Cork", "Munster", "Rescue"],
@@ -1321,6 +1414,7 @@ var resources = [
   {
     title: "The Hogsprickle",
     description: "Hedgehog hospital in Co. Clare that treats hedgehogs and releases them back to the wild.",
+    description_ga: "Ospidéal gráinneog i gContae an Chláir a chuireann cóir leighis ar ghráinneoga agus a scaoileann saor arís iad.",
     category: "Wildlife",
     url: "https://thehogsprickle.weebly.com",
     tags: ["Clare", "Munster", "Rescue"],
@@ -1335,6 +1429,7 @@ var resources = [
   {
     title: "South East Animal Rescue",
     description: "Volunteer-run charity in Enniscorthy that rescues and rehomes dogs and cats across the south-east.",
+    description_ga: "Carthanas faoi stiúir oibrithe deonacha in Inis Córthaidh a tharrthálann madraí agus cait ar fud an oirdheiscirt agus a fhaigheann baile nua dóibh.",
     category: ["Dogs", "Cats"],
     url: "https://southeastanimalrescue.com/",
     tags: ["Wexford", "Leinster", "Rescue"],
@@ -1349,6 +1444,7 @@ var resources = [
   {
     title: "Kenmare Locality Animal Welfare Society",
     description: "KLAWS is a volunteer-run animal rescue charity in Kenmare, Co. Kerry, dedicated to rescuing, rehabilitating, and rehoming abandoned animals while promoting responsible pet ownership and community education.",
+    description_ga: "Is carthanas tarrthála ainmhithe é KLAWS i Neidín, Contae Chiarraí, atá faoi stiúir oibrithe deonacha. Tarrthálann siad ainmhithe tréigthe, athshlánaíonn siad iad agus faigheann siad baile nua dóibh. Cuireann siad úinéireacht fhreagrach peataí agus oideachas pobail chun cinn freisin.",
     category: ["Dogs", "Cats"],
     url: "https://www.klaws.ie/",
     tags: ["Kerry", "Munster", "Rescue"],
@@ -1363,6 +1459,7 @@ var resources = [
   {
     title: "Arklow Cat Rescue",
     description: "A volunteer-run group rescuing, rehabilitating, and rehoming stray and abandoned cats in the Arklow area.",
+    description_ga: "Grúpa faoi stiúir oibrithe deonacha a tharrthálann cait seachráin agus cait thréigthe i gceantar an Inbhir Mhóir, a athshlánaíonn iad agus a fhaigheann baile nua dóibh.",
     category: "Cats",
     url: "https://www.facebook.com/arklowcatrescue/",
     tags: ["Wicklow", "Leinster", "Rescue"],
@@ -1377,6 +1474,7 @@ var resources = [
   {
     title: "Donegal Donkey Sanctuary",
     description: "Gives neglected and unwanted donkeys a permanent home in Raphoe, Co. Donegal. You can visit or sponsor a donkey.",
+    description_ga: "Tugann siad baile buan i Ráth Bhoth, Contae Dhún na nGall, d'asail a ndearnadh faillí iontu nó nach bhfuil ag teastáil. Is féidir cuairt a thabhairt ar asal nó urraíocht a dhéanamh air.",
     category: "Equines",
     url: "https://www.donegaldonkeysanctuary.ie/",
     tags: ["Donegal", "Ulster", "Sanctuary"],
@@ -1391,6 +1489,7 @@ var resources = [
   {
     title: "North Wexford SPCA (NWSPCA)",
     description: "No-kill charity in Gorey with kennels, a cattery and a shop. Rehomes dogs and cats and subsidises neutering.",
+    description_ga: "Carthanas i nGuaire a bhfuil conchróite, catlann agus siopa aige. Ní chuireann siad ainmhithe chun suain gan gá. Faigheann siad baile nua do mhadraí agus do chait, agus fóirdheonaíonn siad neodrú.",
     category: ["Dogs", "Cats"],
     url: "https://www.nwspca.ie/",
     tags: ["Wexford", "Leinster", "SPCA"],
@@ -1405,6 +1504,7 @@ var resources = [
   {
     title: "Community Cats Network",
     description: "Traps, neuters and returns feral cats in Cork, and advises people caring for them. It isn't a rescue, so it can't take cats in.",
+    description_ga: "Gabhann siad cait fhiáine i gCorcaigh, neodraíonn siad iad agus scaoileann siad ar ais iad. Cuireann siad comhairle ar dhaoine a thugann aire do na cait sin. Ní eagraíocht tarrthála iad, agus mar sin ní féidir leo glacadh le cait.",
     category: "Cats",
     url: "https://communitycatsnetwork.org/",
     tags: ["Cork", "Munster", "Rescue"],
@@ -1419,6 +1519,7 @@ var resources = [
   {
     title: "Ten Lives Cat Rescue",
     description: "Volunteer-run rescue in Gorey that fosters and rehomes cats, including barn cats, and neuters feral cats.",
+    description_ga: "Eagraíocht dheonach tarrthála i nGuaire a chuireann cait ar altramas agus a fhaigheann baile nua dóibh, lena n-áirítear cait sciobóil. Neodraíonn siad cait fhiáine freisin.",
     category: "Cats",
     url: "https://tenlivesireland.org/",
     tags: ["Wexford", "Leinster", "Rescue"],
@@ -1433,6 +1534,7 @@ var resources = [
   {
     title: "Kenmare Animal Rescue",
     description: "Takes in, treats and rehomes dogs and cats in Kenmare, Co. Kerry.",
+    description_ga: "Glacann siad le madraí agus le cait i Neidín, Contae Chiarraí, cuireann siad cóir leighis orthu agus faigheann siad baile nua dóibh.",
     category: ["Dogs", "Cats"],
     url: "https://kenmareanimalrescue.ie/",
     tags: ["Kerry", "Munster", "Rescue"],
@@ -1447,6 +1549,7 @@ var resources = [
   {
     title: "Irish Horse Rehoming Programme",
     description: "Rehomes horses and ponies that were impounded or surrendered. Based in Bagenalstown, Co. Carlow, since 2014.",
+    description_ga: "Faigheann siad baile nua do chapaill agus do chapaillíní a cuireadh i bpóna nó a tugadh suas. Tá siad lonnaithe i Muine Bheag, Contae Cheatharlach, ó 2014.",
     category: "Equines",
     url: "https://ihrp.ie/",
     tags: ["Carlow", "Leinster", "Rescue"],
@@ -1461,6 +1564,7 @@ var resources = [
   {
     title: "Second Chance Animal Rescue (SCAR)",
     description: "Volunteer-led rescue providing foster-based care, rehabilitation, and rehoming for dogs and cats across County Clare.",
+    description_ga: "Eagraíocht tarrthála faoi stiúir oibrithe deonacha a chuireann madraí agus cait ar altramas, a athshlánaíonn iad agus a fhaigheann baile nua dóibh ar fud Chontae an Chláir.",
     category: ["Dogs", "Cats"],
     url: "https://scarclare.com",
     tags: ["Clare", "Munster", "Rescue"],
@@ -1475,6 +1579,7 @@ var resources = [
   {
     title: "Cork Cat Action Trust",
     description: "Traps, neuters and returns feral cats in Cork, and fosters and rehomes cats where it can.",
+    description_ga: "Gabhann siad cait fhiáine i gCorcaigh, neodraíonn siad iad agus scaoileann siad ar ais iad. Nuair is féidir, cuireann siad cait ar altramas agus faigheann siad baile nua dóibh.",
     category: "Cats",
     url: "https://catactiontrust.wordpress.com/",
     tags: ["Cork", "Munster", "Rescue"],
@@ -1489,6 +1594,7 @@ var resources = [
   {
     title: "Pauline's Rescue",
     description: "Small independent rescue helping neglected and unwanted animals through fostering, rehabilitation, and careful rehoming.",
+    description_ga: "Eagraíocht bheag neamhspleách tarrthála a chabhraíonn le hainmhithe nach bhfuil ag teastáil nó a ndearnadh faillí iontu. Cuireann siad ar altramas iad, athshlánaíonn siad iad agus faigheann siad baile nua dóibh go cúramach.",
     category: ["Dogs", "Cats", "Equines"],
     url: "https://www.facebook.com/paulinesrescuecork/",
     tags: ["Cork", "Munster", "Rescue"],
@@ -1503,6 +1609,7 @@ var resources = [
   {
     title: "Rehoming Cork Pets",
     description: "Volunteer-run rescue that fosters and rehomes dogs and cats in Cork.",
+    description_ga: "Eagraíocht dheonach tarrthála a chuireann madraí agus cait i gCorcaigh ar altramas agus a fhaigheann baile nua dóibh.",
     category: ["Dogs", "Cats"],
     url: "https://www.rehomingcorkpets.com/",
     tags: ["Cork", "Munster", "Welfare Organization"],
@@ -1517,6 +1624,7 @@ var resources = [
   {
     title: "Rural Animal Welfare Resources (RAWR)",
     description: "Offers neutering vouchers and neuters feral cats in West Cork, and has a shop in Bantry. It isn't a rescue and has no shelter.",
+    description_ga: "Cuireann siad dearbháin neodraithe ar fáil agus neodraíonn siad cait fhiáine in Iarthar Chorcaí. Tá siopa acu i mBeanntraí. Ní eagraíocht tarrthála iad agus níl ionad dídine acu.",
     category: ["Dogs", "Cats"],
     url: "https://rawr.ie/",
     tags: ["Cork", "Munster", "Welfare Organization"],
@@ -1531,6 +1639,7 @@ var resources = [
   {
     title: "Animals in Need",
     description: "Rescue organisation aiding neglected and stray animals with veterinary care, fostering, and adoption services in Donegal.",
+    description_ga: "Eagraíocht tarrthála i nDún na nGall a chabhraíonn le hainmhithe seachráin agus le hainmhithe a ndearnadh faillí iontu. Cuireann siad cúram tréidliachta, altramas agus uchtú ar fáil.",
     category: ["Dogs", "Cats"],
     url: "https://animalsinneeddonegal.com/",
     tags: ["Donegal", "Ulster", "Rescue"],
@@ -1545,6 +1654,7 @@ var resources = [
   {
     title: "Animal Trust Fund",
     description: "Rescues and rehomes animals in Dublin, gets vet care for injured animals and neuters feral cats.",
+    description_ga: "Tarrthálann siad ainmhithe i mBaile Átha Cliath agus faigheann siad baile nua dóibh. Eagraíonn siad cúram tréidliachta d'ainmhithe gortaithe agus neodraíonn siad cait fhiáine.",
     category: ["Dogs", "Cats", "Birds", "Small Animals", "Equines", "Wildlife"],
     url: "https://www.animaltrustfund.com/",
     tags: ["Dublin", "Leinster", "Rescue"],
@@ -1559,6 +1669,7 @@ var resources = [
   {
     title: "Cats Aid",
     description: "Rescues and rehomes cats in Dublin, Kildare and Wicklow, and neuters feral cats.",
+    description_ga: "Tarrthálann siad cait i mBaile Átha Cliath, i gCill Dara agus i gCill Mhantáin agus faigheann siad baile nua dóibh. Neodraíonn siad cait fhiáine freisin.",
     category: "Cats",
     url: "https://www.catsaid.ie/",
     tags: ["Dublin", "Kildare", "Wicklow", "Leinster", "Rescue"],
@@ -1573,6 +1684,7 @@ var resources = [
   {
     title: "Clondalkin Animal Aid",
     description: "Volunteer rescue helping dogs and cats through fostering, veterinary treatment, and rehoming within the Clondalkin area.",
+    description_ga: "Eagraíocht dheonach tarrthála a chabhraíonn le madraí agus le cait i gceantar Chluain Dolcáin. Cuireann siad ar altramas iad, eagraíonn siad cóir leighis dóibh agus faigheann siad baile nua dóibh.",
     category: ["Dogs", "Cats"],
     url: "https://www.clondalkinanimalaid.ie/",
     tags: ["Dublin", "Leinster", "Rescue"],
@@ -1587,6 +1699,7 @@ var resources = [
   {
     title: "Dogs Angels",
     description: "Volunteer-run dog rescue in Dublin, with volunteers around the country. Dogs get vet care and a foster home until they're adopted.",
+    description_ga: "Eagraíocht dheonach tarrthála madraí i mBaile Átha Cliath. Tá oibrithe deonacha acu ar fud na tíre. Faigheann na madraí cúram tréidliachta agus baile altrama go dtí go n-uchtaítear iad.",
     category: "Dogs",
     url: "https://dogsangels.ie/",
     tags: ["Dublin", "Leinster", "Rescue"],
@@ -1601,6 +1714,7 @@ var resources = [
   {
     title: "Fingal SPCA",
     description: "Independent charity for stray and unwanted animals in north Dublin, run by volunteers and fosterers.",
+    description_ga: "Carthanas neamhspleách d'ainmhithe seachráin agus d'ainmhithe nach bhfuil ag teastáil i dtuaisceart Bhaile Átha Cliath. Tá sé faoi stiúir oibrithe deonacha agus daoine a chuireann bailte altrama ar fáil.",
     category: ["Dogs", "Cats"],
     url: "https://fingalspca.ie/",
     tags: ["Dublin", "Leinster", "SPCA"],
@@ -1628,6 +1742,7 @@ var resources = [
   {
     title: "North Dublin Cat Rescue",
     description: "Volunteer-run cat rescue focusing on stray and abandoned cats through fostering, neutering, and adoption.",
+    description_ga: "Eagraíocht dheonach tarrthála cat a dhíríonn ar chait seachráin agus ar chait thréigthe. Cuireann siad ar altramas iad, neodraíonn siad iad agus faigheann siad baile nua dóibh.",
     category: "Cats",
     url: "https://www.facebook.com/northdublincatrescue/",
     tags: ["Dublin", "Leinster", "Rescue"],
@@ -1642,6 +1757,7 @@ var resources = [
   {
     title: "St Francis Dispensary for Sick & Injured Animals",
     description: "Low-cost vet clinic in Dublin for the pets of people on limited means, since 1926. By appointment. Doesn't rehome animals.",
+    description_ga: "Clinic tréidliachta ar chostas íseal i mBaile Átha Cliath, ó 1926, do pheataí daoine a bhfuil ioncam teoranta acu. Ní mór coinne a dhéanamh roimh ré. Ní fhaigheann siad baile nua d'ainmhithe.",
     category: ["Dogs", "Cats", "Birds", "Small Animals", "Equines", "Wildlife"],
     url: "https://stfrancis.ie/",
     tags: ["Dublin", "Leinster", "Rescue"],
@@ -1656,6 +1772,7 @@ var resources = [
   {
     title: "The Cat and Dog Protection Association of Ireland",
     description: "No-kill charity that keeps rescued dogs and cats in foster homes until they're adopted. Also offers low-cost neutering.",
+    description_ga: "Carthanas a choinníonn madraí agus cait a tarrtháladh i mbailte altrama go dtí go n-uchtaítear iad. Ní chuireann siad ainmhithe chun suain gan gá. Cuireann siad neodrú ar chostas íseal ar fáil freisin.",
     category: ["Dogs", "Cats"],
     url: "https://www.cdpa.ie/",
     tags: ["Dublin", "Leinster", "Rescue"],
@@ -1670,6 +1787,7 @@ var resources = [
   {
     title: "TNR West Dublin",
     description: "Trap-neuter-return group managing feral cat colonies to reduce suffering and population growth humanely.",
+    description_ga: "Grúpa a bhainistíonn coilíneachtaí cat fiáin. Gabhann siad na cait, neodraíonn siad iad agus scaoileann siad ar ais iad, chun fulaingt a laghdú agus chun srian a chur le líon na gcat ar bhealach daonnachtúil.",
     category: "Cats",
     url: "https://www.facebook.com/groups/tnr.west.dublin/",
     tags: ["Dublin", "Leinster", "Welfare Organization"],
@@ -1684,6 +1802,7 @@ var resources = [
   {
     title: "Galway Cat Rescue",
     description: "Cat rescue providing emergency care, fostering, neutering, and adoption for abandoned and injured cats in Galway.",
+    description_ga: "Eagraíocht tarrthála do chait thréigthe agus do chait ghortaithe i nGaillimh. Cuireann siad cúram éigeandála, altramas, neodrú agus uchtú ar fáil.",
     category: "Cats",
     url: "https://www.galwaycatrescue.ie/",
     tags: ["Galway", "Connacht", "Rescue"],
@@ -1698,6 +1817,7 @@ var resources = [
   {
     title: "Renvyle Cat & Dog Rescue",
     description: "Rescues and rehomes cats and dogs in Renvyle and around Connemara.",
+    description_ga: "Tarrthálann siad cait agus madraí i Rinn Mhaoile agus ar fud Chonamara agus faigheann siad baile nua dóibh.",
     category: ["Dogs", "Cats"],
     url: "https://renvylecatanddogrescue.org/",
     tags: ["Galway", "Connacht", "Rescue"],
@@ -1712,6 +1832,7 @@ var resources = [
   {
     title: "Homes for Unwanted Greyhounds (HUG)",
     description: "Volunteer-run rescue that finds homes for ex-racing and unwanted greyhounds.",
+    description_ga: "Eagraíocht dheonach tarrthála a fhaigheann baile do chúnna a bhíodh ag rásaíocht agus do chúnna nach bhfuil ag teastáil.",
     category: "Dogs",
     url: "https://homesforunwantedgreyhounds.ie/",
     tags: ["Kerry", "Munster", "Rescue"],
@@ -1726,6 +1847,7 @@ var resources = [
   {
     title: "A Dog's Life",
     description: "Dog rescue helping dogs through fostering, veterinary care, and rehoming. Based in Kilkenny but working closely with Waterford dog pound.",
+    description_ga: "Eagraíocht tarrthála a chuireann madraí ar altramas, a thugann cúram tréidliachta dóibh agus a fhaigheann baile nua dóibh. Tá siad lonnaithe i gCill Chainnigh, ach oibríonn siad go dlúth le póna madraí Phort Láirge.",
     category: "Dogs",
     url: "https://www.adogslife.ie/",
     tags: ["Kilkenny", "Waterford", "Leinster", "Munster", "Rescue"],
@@ -1740,6 +1862,7 @@ var resources = [
   {
     title: "Deel Sighthound Rescue",
     description: "Rescue dedicated to greyhounds and lurchers, providing rehabilitation and family rehoming opportunities.",
+    description_ga: "Eagraíocht tarrthála do chúnna agus do luirsirí. Athshlánaíonn siad iad agus faigheann siad baile nua dóibh le teaghlach.",
     category: "Dogs",
     url: "https://deelsighthoundrescue.ie/",
     tags: ["Limerick", "Munster", "Rescue"],
@@ -1754,6 +1877,7 @@ var resources = [
   {
     title: "Limerick Feral Cats",
     description: "Community group managing feral cat colonies through trapping, neutering, and ongoing welfare support.",
+    description_ga: "Grúpa pobail a bhainistíonn coilíneachtaí cat fiáin. Gabhann siad na cait, neodraíonn siad iad agus tugann siad tacaíocht leanúnach dóibh.",
     category: "Cats",
     url: "https://www.facebook.com/LimerickFeralCats/",
     tags: ["Limerick", "Munster", "Welfare Organization"],
@@ -1768,6 +1892,7 @@ var resources = [
   {
     title: "Molly Moo's Westie Rescue",
     description: "Breed-specific rescue helping West Highland Terriers in need with fostering, medical care, and rehoming.",
+    description_ga: "Eagraíocht tarrthála do phór amháin, brocairí bána na nGarbhchríoch (Westies). Cuireann siad madraí atá i ngátar ar altramas, eagraíonn siad cúram leighis dóibh agus faigheann siad baile nua dóibh.",
     category: "Dogs",
     url: "https://www.facebook.com/mollymooswestierescue/",
     tags: ["Limerick", "Munster", "Rescue"],
@@ -1782,6 +1907,7 @@ var resources = [
   {
     title: "Star Rescue",
     description: "Rescue in Newcastle West, Co. Limerick, that rehomes dogs and cats and neuters feral cats.",
+    description_ga: "Eagraíocht tarrthála sa Chaisleán Nua Thiar, Contae Luimnigh, a fhaigheann baile nua do mhadraí agus do chait agus a neodraíonn cait fhiáine.",
     category: ["Dogs", "Cats"],
     url: "https://www.starrescue.ie/",
     tags: ["Limerick", "Munster", "Rescue"],
@@ -1796,6 +1922,7 @@ var resources = [
   {
     title: "Hungry Horse Outside",
     description: "Cares for around 150 rescued horses and ponies in Newtownforbes, Co. Longford, and finds homes for some.",
+    description_ga: "Tugann siad aire do thart ar 150 capall agus capaillín a tarrtháladh, sa Lios Breac, Contae an Longfoirt, agus faigheann siad baile do chuid acu.",
     category: "Equines",
     url: "https://www.hungryhorseoutside.com/",
     tags: ["Longford", "Leinster", "Rescue"],
@@ -1810,6 +1937,7 @@ var resources = [
   {
     title: "Longford SPCA",
     description: "Independent charity helping dogs and cats in Longford. Offers discounted neutering and has a shop in Longford town. Separate from the NSPCA's Longford centre.",
+    description_ga: "Carthanas neamhspleách a chabhraíonn le madraí agus le cait sa Longfort. Cuireann siad neodrú ar fáil ar lascaine agus tá siopa acu i mbaile an Longfoirt. Ní hionann iad agus ionad an NSPCA sa Longfort.",
     category: ["Dogs", "Cats"],
     url: "https://www.facebook.com/longford.spca/",
     tags: ["Longford", "Leinster", "SPCA"],
@@ -1824,6 +1952,7 @@ var resources = [
   {
     title: "Back Into Daylight Animal Sanctuary",
     description: "Sanctuary offering lifelong care to animals with complex needs who may not be suitable for rehoming.",
+    description_ga: "Tearmann a thugann aire ar feadh a saoil d'ainmhithe a bhfuil riachtanais chasta acu agus nach bhfuil, b'fhéidir, oiriúnach le haghaidh baile nua.",
     category: ["Dogs", "Cats", "Birds", "Small Animals"],
     url: "https://backintodaylight.com/",
     tags: ["Meath", "Leinster", "Sanctuary"],
@@ -1838,6 +1967,7 @@ var resources = [
   {
     title: "Meath SPCA",
     description: "Rescues and rehomes animals throughout Meath, providing shelter, veterinary care, and welfare education.",
+    description_ga: "Tarrthálann siad ainmhithe ar fud na Mí agus faigheann siad baile nua dóibh. Cuireann siad dídean, cúram tréidliachta agus oideachas faoi leas ainmhithe ar fáil.",
     category: ["Dogs", "Cats"],
     url: "https://www.meathspca.com/",
     tags: ["Meath", "Leinster", "SPCA"],
@@ -1852,6 +1982,7 @@ var resources = [
   {
     title: "Mollie's Animal Rescue",
     description: "Small rescue helping dogs and cats through fostering, rehabilitation, and placement into permanent homes.",
+    description_ga: "Eagraíocht bheag tarrthála a chuireann madraí agus cait ar altramas, a athshlánaíonn iad agus a fhaigheann baile buan dóibh.",
     category: ["Dogs", "Cats"],
     url: "https://mollies-animal-rescue.weebly.com/",
     tags: ["Meath", "Leinster", "Rescue"],
@@ -1866,6 +1997,7 @@ var resources = [
   {
     title: "TNR South Roscommon",
     description: "Trap-neuter-return group improving feral cat welfare and reducing overpopulation humanely in South Roscommon.",
+    description_ga: "Grúpa a ghabhann cait fhiáine i ndeisceart Ros Comáin, a neodraíonn iad agus a scaoileann ar ais iad. Cuireann siad feabhas ar leas na gcat agus laghdaíonn siad líon na gcat ar bhealach daonnachtúil.",
     category: "Cats",
     url: "https://www.facebook.com/p/TNR-south-Roscommon-100064600065084/",
     tags: ["Roscommon", "Connacht", "Welfare Organization"],
@@ -1880,6 +2012,7 @@ var resources = [
   {
     title: "Sathya Sai Sanctuary Trust",
     description: "Rest home for donkeys in Castlebaldwin, Co. Sligo, since 1991. Also takes in horses, ponies and mules.",
+    description_ga: "Áit scíthe d'asail i mBéal Átha na gCarraigíní, Contae Shligigh, ó 1991. Glacann siad le capaill, le capaillíní agus le miúileanna freisin.",
     category: "Equines",
     url: "https://www.donkeys.ie/",
     tags: ["Sligo", "Connacht", "Sanctuary"],
@@ -1894,6 +2027,7 @@ var resources = [
   {
     title: "Cappanagarrane Horse Rescue",
     description: "Equine rescue rehabilitating neglected horses and providing sanctuary or carefully managed rehoming.",
+    description_ga: "Eagraíocht tarrthála capall a athshlánaíonn capaill a ndearnadh faillí iontu. Tugann siad tearmann dóibh nó faigheann siad baile nua dóibh go cúramach.",
     category: "Equines",
     url: "https://www.facebook.com/HorserescueTipp/",
     tags: ["Tipperary", "Munster", "Rescue"],
@@ -1908,6 +2042,7 @@ var resources = [
   {
     title: "Great Hounds in Need",
     description: "Rescues greyhounds and lurchers near Clonmel and finds them homes in Ireland and abroad.",
+    description_ga: "Tarrthálann siad cúnna agus luirsirí gar do Chluain Meala agus faigheann siad baile dóibh in Éirinn agus thar lear.",
     category: "Dogs",
     url: "https://www.greathounds.ie/",
     tags: ["Tipperary", "Munster", "Rescue"],
@@ -1922,6 +2057,7 @@ var resources = [
   {
     title: "Roscrea SPCA",
     description: "Local animal welfare group rescuing, sheltering, and rehoming animals while supporting community education.",
+    description_ga: "Grúpa áitiúil leasa ainmhithe a tharrthálann ainmhithe, a thugann dídean dóibh agus a fhaigheann baile nua dóibh. Tacaíonn siad le hoideachas pobail freisin.",
     category: ["Dogs", "Cats"],
     url: "https://www.facebook.com/RoscreaSPCA/",
     tags: ["Tipperary", "Munster", "SPCA"],
@@ -1950,6 +2086,7 @@ var resources = [
   {
     title: "Forgotten Horses Ireland",
     description: "Volunteer-run rescue for neglected horses in south Galway, since 2012. Visits by appointment.",
+    description_ga: "Eagraíocht dheonach tarrthála i ndeisceart na Gaillimhe ó 2012, do chapaill a ndearnadh faillí iontu. Ní mór coinne a dhéanamh roimh ré.",
     category: "Equines",
     url: "https://forgottenhorses.com/",
     tags: ["Galway", "Connacht", "Rescue"],
@@ -1964,6 +2101,7 @@ var resources = [
   {
     title: "Bear’s Paw It Forward",
     description: "Supports animal rescues and helps homeless people with pets across Ireland.",
+    description_ga: "Tacaíonn siad le heagraíochtaí tarrthála ainmhithe agus cabhraíonn siad le daoine gan dídean a bhfuil peataí acu, ar fud na hÉireann.",
     category: ["Dogs", "Cats"],
     url: "https://bearspawitforward.ie/",
     tags: ["Cork", "Munster", "National", "Welfare Organization"],
@@ -1978,6 +2116,7 @@ var resources = [
   {
     title: "Working Animal Guardians - WAG Rescue",
     description: "Small, foster based dog rescue operating in Dublin and Meath. WAG CLG is run by volunteers.",
+    description_ga: "Eagraíocht bheag tarrthála madraí atá ag obair i mBaile Átha Cliath agus sa Mhí. Cuireann siad madraí ar altramas. Is oibrithe deonacha a reáchtálann WAG CLG.",
     category: "Dogs",
     url: "https://www.facebook.com/p/Working-Animal-Guardians-WAG-100064569014999",
     tags: ["Dublin", "Meath", "Leinster", "Rescue"],
@@ -1992,6 +2131,7 @@ var resources = [
   {
     title: "Dublin Dog Hub",
     description: "Runs Dublin City Council's dog shelter. Finds homes for stray, seized and unwanted dogs.",
+    description_ga: "Reáchtálann siad dídean madraí Chomhairle Cathrach Bhaile Átha Cliath. Faigheann siad baile do mhadraí seachráin, do mhadraí a urghabhadh agus do mhadraí nach bhfuil ag teastáil.",
     category: "Dogs",
     url: "https://www.dublindoghub.ie/",
     tags: ["Dublin", "Leinster", "Rescue"],
@@ -2006,6 +2146,7 @@ var resources = [
   {
     title: "Angie’s Ark Rescue",
     description: "Small scale rescue for dogs and cats.",
+    description_ga: "Eagraíocht tarrthála ar scála beag do mhadraí agus do chait.",
     category: ["Dogs", "Cats"],
     url: "https://www.facebook.com/Angiesarkrescue",
     tags: ["Dublin", "Leinster", "Rescue"],
@@ -2020,6 +2161,7 @@ var resources = [
   {
     title: "Dublin County Dog Shelter",
     description: "The council dog shelter for Fingal, South Dublin and Dún Laoghaire-Rathdown. At Hollygrove Kennels in Newcastle, Co. Dublin.",
+    description_ga: "Dídean madraí na comhairle a fhreastalaíonn ar Fhine Gall, ar Bhaile Átha Cliath Theas agus ar Dhún Laoghaire-Ráth an Dúin. Tá an dídean lonnaithe ag Hollygrove Kennels sa Chaisleán Nua, Contae Bhaile Átha Cliath.",
     category: "Dogs",
     url: "https://www.instagram.com/dublincountydogshelter/",
     tags: ["Dublin", "Leinster", "Municipal Animal Control"],
@@ -2048,6 +2190,7 @@ var resources = [
   {
     title: "Meath Dog Shelter",
     description: "County council dog control facility providing stray dog services.",
+    description_ga: "Ionad rialaithe madraí na comhairle contae, a chuireann seirbhísí do mhadraí seachráin ar fáil.",
     category: "Dogs",
     url: "https://www.meath.ie/council/council-services/environment/control-of-animals/dogs/dog-pound-and-local-animal-charities",
     tags: ["Meath", "Leinster", "Municipal Animal Control"],
@@ -2062,6 +2205,7 @@ var resources = [
   {
     title: "Joan's Animal Rescue Centre",
     description: "Small rescue in Glangevlin, Co. Cavan, that rehomes dogs and cats around Cavan and Leitrim. Has a charity shop in Manorhamilton.",
+    description_ga: "Eagraíocht bheag tarrthála i nGleann Ghaibhle, Contae an Chabháin, a fhaigheann baile nua do mhadraí agus do chait i gceantar an Chabháin agus Liatroma. Tá siopa carthanais acu i gCluainín.",
     category: ["Dogs", "Cats"],
     url: "https://www.facebook.com/Joansarcanimalsanctuary/",
     tags: ["Cavan", "Ulster", "Rescue"],
@@ -2076,6 +2220,7 @@ var resources = [
   {
     title: "Araglin Animal Sanctuary",
     description: "Animal sanctuary and glamping facilities. Donations to the sanctuary can be made by purchasing their honey.",
+    description_ga: "Tearmann ainmhithe agus láithreán glampála. Is féidir tacú leis an tearmann trína gcuid meala a cheannach.",
     category: ["Dogs", "Cats", "Birds", "Small Animals", "Equines"],
     url: "https://www.facebook.com/araglinsanctuary/",
     tags: ["Cork", "Munster", "Sanctuary"],
@@ -2090,6 +2235,7 @@ var resources = [
   {
     title: "Rehoming Irish Greyhounds Team (RIGHT)",
     description: "RIGHT is a volunteer-led, foster-based organisation dedicated to rehoming Irish greyhounds.",
+    description_ga: "Is eagraíocht faoi stiúir oibrithe deonacha í RIGHT, a oibríonn trí bhailte altrama. Tá siad tiomanta do bhaile nua a fháil do chúnna Éireannacha.",
     category: "Dogs",
     url: "https://www.adoptagreyhound.ie/",
     tags: ["Dublin", "Leinster", "Rescue"],
@@ -2104,6 +2250,7 @@ var resources = [
   {
     title: "Northern Ireland Staffordshire Bull Terrier Rescue (NISBTR)",
     description: "An independent charity that finds new and loving homes for unwanted, abandoned, neglected and abused Staffords.",
+    description_ga: "Carthanas neamhspleách a fhaigheann baile nua grámhar do tharbh-bhrocairí Staffordshire nach bhfuil ag teastáil, a tréigeadh, a ndearnadh faillí iontu nó ar tugadh drochíde dóibh.",
     category: "Dogs",
     url: "https://www.nisbtr.co.uk/",
     tags: ["Down", "Ulster", "Rescue"],
@@ -2118,6 +2265,7 @@ var resources = [
   {
     title: "Clare Greyhound Sanctuary",
     description: "A small, privately run sanctuary for rescued and retired greyhounds.",
+    description_ga: "Tearmann beag príobháideach do chúnna a tarrtháladh agus do chúnna atá éirithe as an rásaíocht.",
     category: "Dogs",
     url: "https://www.claregreyhoundsanctuary.com/",
     tags: ["Clare", "Munster", "Sanctuary"],
@@ -2132,6 +2280,7 @@ var resources = [
   {
     title: "Lucky's Cat Rescue",
     description: "Fosters and rehomes cats from west Dublin and north Kildare, and helps feral cats.",
+    description_ga: "Cuireann siad cait as iarthar Bhaile Átha Cliath agus as tuaisceart Chill Dara ar altramas agus faigheann siad baile nua dóibh. Cabhraíonn siad le cait fhiáine freisin.",
     category: "Cats",
     url: "https://www.facebook.com/LuckysRescue",
     tags: ["Kildare", "Dublin", "Leinster", "Rescue"],
@@ -2146,6 +2295,7 @@ var resources = [
   {
     title: "Ulster Society for the Prevention of Cruelty to Animals (USPCA)",
     description: "Rehomes animals, treats injured wildlife and investigates cruelty across Northern Ireland. Based in Newry.",
+    description_ga: "Faigheann siad baile nua d'ainmhithe, cuireann siad cóir leighis ar ainmhithe fiáine gortaithe agus fiosraíonn siad drochíde ar fud Thuaisceart Éireann. Tá siad lonnaithe san Iúr.",
     category: ["Dogs", "Cats", "Wildlife"],
     url: "https://uspca.co.uk/",
     tags: ["Down", "Ulster", "SPCA"],
@@ -2160,6 +2310,7 @@ var resources = [
   {
     title: "Assisi Animal Sanctuary",
     description: "Independent sanctuary in Conlig, near Newtownards, that rehomes dogs, cats and small animals.",
+    description_ga: "Tearmann neamhspleách sa Choinleac, gar do Bhaile Nua na hArda, a fhaigheann baile nua do mhadraí, do chait agus d'ainmhithe beaga.",
     category: ["Dogs", "Cats", "Small Animals"],
     url: "https://www.assisi-ni.org/",
     tags: ["Down", "Ulster", "Sanctuary"],
@@ -2174,6 +2325,7 @@ var resources = [
   {
     title: "Tyrone Husky Rescue",
     description: "Rescues and rehomes huskies and other northern breeds across the island of Ireland, since 2017.",
+    description_ga: "Tarrthálann siad huscaithe agus pórtha tuaisceartacha eile ar fud oileán na hÉireann ó 2017, agus faigheann siad baile nua dóibh.",
     category: "Dogs",
     url: "https://www.facebook.com/TyroneHuskyRescue",
     tags: ["Tyrone", "Ulster", "National", "Rescue"],
@@ -2188,6 +2340,7 @@ var resources = [
   {
     title: "Whiskers and Purrs",
     description: "A cat rescue based in New Ross aiming to help sick, injured and unwanted cats and kittens and find them new loving homes.",
+    description_ga: "Eagraíocht tarrthála cat i Ros Mhic Thriúin. Cabhraíonn siad le cait agus le piscíní atá tinn nó gortaithe, nó nach bhfuil ag teastáil, agus faigheann siad baile nua grámhar dóibh.",
     category: "Cats",
     url: "https://www.facebook.com/whiskersandpurrsrescue/",
     tags: ["Wexford", "Leinster", "Rescue"],
@@ -2202,6 +2355,7 @@ var resources = [
   {
     title: "The Barn Animal Rescue",
     description: "Rescues and rehomes dogs and cats in Carrowdore, Co. Down. Some stay for life.",
+    description_ga: "Tarrthálann siad madraí agus cait i gCeathrú Dobhair, Contae an Dúin, agus faigheann siad baile nua dóibh. Fanann cuid acu ann ar feadh a saoil.",
     category: ["Dogs", "Cats"],
     url: "https://www.thebarnanimalrescue.co.uk/",
     tags: ["Down", "Ulster", "Sanctuary"],
@@ -2216,6 +2370,7 @@ var resources = [
   {
     title: "Dogs Trust (NI)",
     description: "Dog rehoming centre in Ballymena with space for up to 50 dogs. Part of the UK charity Dogs Trust.",
+    description_ga: "Ionad sa Bhaile Meánach a fhaigheann baile nua do mhadraí. Tá spás ann do 50 madra ar a mhéad. Is cuid é de Dogs Trust, carthanas ón Ríocht Aontaithe.",
     category: "Dogs",
     url: "https://www.dogstrust.org.uk/rehoming/our-centres/ballymena",
     tags: ["Antrim", "Ulster", "Rescue"],
@@ -2230,6 +2385,7 @@ var resources = [
   {
     title: "Paws and People",
     description: "Small rescue run from a family home since 2014. Rehomes dogs, cats and other animals. Visits by appointment.",
+    description_ga: "Eagraíocht bheag tarrthála atá á reáchtáil i dteach teaghlaigh ó 2014. Faigheann siad baile nua do mhadraí, do chait agus d'ainmhithe eile. Ní mór coinne a dhéanamh roimh ré.",
     category: ["Dogs", "Cats"],
     url: "https://pawsandpeople.wixsite.com/pawsandpeopleni",
     tags: ["Down", "Ulster", "Rescue"],
@@ -2244,6 +2400,7 @@ var resources = [
   {
     title: "Almost Home",
     description: "Rescue, rehabilitate and rehome companion animals and other small animals across Northern Ireland.",
+    description_ga: "Tarrthálann siad peataí agus ainmhithe beaga eile ar fud Thuaisceart Éireann, athshlánaíonn siad iad agus faigheann siad baile nua dóibh.",
     category: ["Dogs", "Cats", "Birds", "Small Animals"],
     url: "https://www.almosthome-ni.org/",
     tags: ["Down", "Ulster", "Rescue"],
@@ -2258,6 +2415,7 @@ var resources = [
   {
     title: "Rosie's Trust",
     description: "Dedicated to helping cancer patients, people receiving end of life care and older people (65+) with mobility issues to keep their companion pets by their side.",
+    description_ga: "Cabhraíonn siad le hothair ailse, le daoine atá ag fáil cúram deireadh saoil agus le daoine scothaosta (65+) a bhfuil fadhbanna soghluaisteachta acu a gcuid peataí a choinneáil lena dtaobh.",
     category: ["Dogs", "Cats", "Birds", "Small Animals"],
     url: "https://www.rosiestrust.org/",
     tags: ["Down", "Ulster", "Welfare Organization"],
@@ -2272,6 +2430,7 @@ var resources = [
   {
     title: "Rainbow Rehoming",
     description: "Rehomes dogs and cats in Eglinton, Co. Derry, including dogs from council pounds.",
+    description_ga: "Faigheann siad baile nua do mhadraí agus do chait sa Mhagh, Contae Dhoire, lena n-áirítear madraí ó phónaí madraí na gcomhairlí.",
     category: ["Dogs", "Cats"],
     url: "https://www.rainbowrehoming.com/",
     tags: ["Derry", "Ulster", "Rescue"],
@@ -2286,6 +2445,7 @@ var resources = [
   {
     title: "Bright Eyes Animal Sanctuary",
     description: "No-kill sanctuary near Ballinamallard, Co. Fermanagh, since 1989. Dogs and cats that can't be rehomed stay for life.",
+    description_ga: "Tearmann gar do Bhéal Átha na Mallacht, Contae Fhear Manach, ó 1989. Ní chuireann siad ainmhithe chun suain gan gá. Fanann madraí agus cait nach féidir baile nua a fháil dóibh ann ar feadh a saoil.",
     category: ["Dogs", "Cats"],
     url: "https://www.brighteyesanimalsanctuary.com/",
     tags: ["Fermanagh", "Ulster", "Sanctuary"],
@@ -2300,6 +2460,7 @@ var resources = [
   {
     title: "Galway Dog Pound",
     description: "Galway City Council's dog pound in Ballybane. Holds stray dogs and rehomes those that aren't claimed.",
+    description_ga: "Póna madraí Chomhairle Cathrach na Gaillimhe sa Bhaile Bán. Coinníonn siad madraí seachráin agus faigheann siad baile nua dóibh siúd nach n-éilítear.",
     category: "Dogs",
     url: "https://www.galwaycity.ie/services/environment/environment-services/control-of-dogs/",
     tags: ["Galway", "Connacht", "Municipal Animal Control"],
@@ -2314,6 +2475,7 @@ var resources = [
   {
     title: "Waterford City & County Dog Pound",
     description: "Waterford council's dog pound in Bilberry. Reunites lost dogs with their owners and rehomes others. Visits by appointment.",
+    description_ga: "Póna madraí Chomhairle Cathrach agus Contae Phort Láirge i gCarraig na bhFraochán. Cuireann siad madraí a chuaigh amú ar ais chuig a n-úinéirí agus faigheann siad baile nua do mhadraí eile. Ní mór coinne a dhéanamh roimh ré.",
     category: "Dogs",
     url: "https://www.facebook.com/WaterfordDogShelter/",
     tags: ["Waterford", "Munster", "Municipal Animal Control"],
@@ -2328,6 +2490,7 @@ var resources = [
   {
     title: "Midland Animal Care",
     description: "Provides dog warden and shelter services to several councils, including Carlow, Kilkenny, Meath, Roscommon and South Dublin.",
+    description_ga: "Cuireann siad seirbhísí maor madraí agus dídean madraí ar fáil do roinnt comhairlí, lena n-áirítear Ceatharlach, Cill Chainnigh, an Mhí, Ros Comáin agus Baile Átha Cliath Theas.",
     category: "Dogs",
     url: "https://midlandanimalcare.ie/",
     tags: ["Laois", "Longford", "Leinster", "Municipal Animal Control"],
@@ -2342,6 +2505,7 @@ var resources = [
   {
     title: "Kerry County Council Dog Pound",
     description: "Kerry County Council's dog pound in Tralee. Holds stray dogs and rehomes those that aren't claimed. Visits by appointment.",
+    description_ga: "Póna madraí Chomhairle Contae Chiarraí i dTrá Lí. Coinníonn siad madraí seachráin agus faigheann siad baile nua dóibh siúd nach n-éilítear. Ní mór coinne a dhéanamh roimh ré.",
     category: "Dogs",
     url: "https://www.facebook.com/kerrycountycouncildogpound/",
     tags: ["Kerry", "Munster", "Municipal Animal Control"],
@@ -2356,6 +2520,7 @@ var resources = [
   {
     title: "Twin Towns Lost and Found Dogs",
     description: "Small rescue for lost, stray and abandoned dogs around the Finn Valley, Co. Donegal.",
+    description_ga: "Eagraíocht bheag tarrthála do mhadraí a chuaigh amú, do mhadraí seachráin agus do mhadraí tréigthe i gceantar Finn Valley, Contae Dhún na nGall.",
     category: "Dogs",
     url: "https://twintownslostandfounddogs.weebly.com/",
     tags: ["Donegal", "Ulster", "Rescue"],
@@ -2370,6 +2535,7 @@ var resources = [
   {
     title: "Donegal Dog Shelter",
     description: "Donegal County Council's dog shelter in Glencar, Letterkenny. Open on weekdays.",
+    description_ga: "Dídean madraí Chomhairle Contae Dhún na nGall i gceantar Glencar, Leitir Ceanainn. Ar oscailt i rith na seachtaine.",
     category: "Dogs",
     url: "https://www.donegalcoco.ie/en/services/other-services/veterinary-services/dog-shelter/",
     tags: ["Donegal", "Ulster", "Municipal Animal Control"],
@@ -2384,6 +2550,7 @@ var resources = [
   {
     title: "Animal Care Society Cork",
     description: "A small rescue helping cats and dogs in the Cork area.",
+    description_ga: "Eagraíocht bheag tarrthála a chabhraíonn le cait agus le madraí i gceantar Chorcaí.",
     category: ["Dogs", "Cats"],
     url: "https://www.facebook.com/CORKACS/",
     tags: ["Cork", "Munster", "Rescue"],
@@ -2398,6 +2565,7 @@ var resources = [
   {
     title: "Angels House Pet Rehoming *",
     description: "A few people who help find homes for pets in need, in their spare time.",
+    description_ga: "Cúpla duine a chabhraíonn, ina gcuid ama shaoir, le baile a fháil do pheataí atá i ngátar.",
     category: ["Dogs", "Cats"],
     url: "https://www.facebook.com/angelshousepetrehoming/",
     tags: ["Dublin", "Leinster", "Rescue"],
@@ -2412,6 +2580,7 @@ var resources = [
   {
     title: "Animal Connexions",
     description: "Volunteer-run rescue for dogs and cats in Northern Ireland, since 1996.",
+    description_ga: "Eagraíocht tarrthála do mhadraí agus do chait i dTuaisceart Éireann, faoi stiúir oibrithe deonacha ó 1996.",
     category: ["Dogs", "Cats"],
     url: "https://www.facebook.com/AnimalConnexionsNI/",
     tags: ["Armagh", "Ulster", "Rescue"],
@@ -2426,6 +2595,7 @@ var resources = [
   {
     title: "Animal Rescue Dublin *",
     description: "Volunteers who rescue dogs in Dublin and keep them in foster homes until they're adopted.",
+    description_ga: "Oibrithe deonacha a tharrthálann madraí i mBaile Átha Cliath agus a choinníonn i mbailte altrama iad go dtí go n-uchtaítear iad.",
     category: "Dogs",
     url: "https://www.facebook.com/animalrescuedublin/",
     tags: ["Dublin", "Leinster", "Rescue"],
@@ -2440,6 +2610,7 @@ var resources = [
   {
     title: "Carrickfergus Dog Pound",
     description: "Dog pound in Carrickfergus for stray dogs from Antrim, Carrickfergus, Larne and Newtownabbey.",
+    description_ga: "Póna madraí i gCarraig Fhearghais do mhadraí seachráin as Aontroim, Carraig Fhearghais, Latharna agus Baile na Mainistreach.",
     category: ["Dogs"],
     url: "https://www.facebook.com/larneandnewtownabbeydogpound/",
     tags: ["Antrim", "Ulster", "Municipal Animal Control"],
@@ -2454,6 +2625,7 @@ var resources = [
   {
     title: "Derry & Strabane Council Dog Shelter",
     description: "The council's dog shelter in Pennyburn, Derry. Holds stray dogs and rehomes those that aren't claimed. Doesn't take unwanted dogs.",
+    description_ga: "Dídean madraí na comhairle i gceantar Pennyburn, Doire. Coinníonn siad madraí seachráin agus faigheann siad baile nua dóibh siúd nach n-éilítear. Ní ghlacann siad le madraí nach bhfuil ag teastáil óna n-úinéirí.",
     category: ["Dogs"],
     url: "https://www.derrystrabane.com/services/health-communitywellbeing/dog-control-animal-welfare/report-a-lost,-stray-or-stolen-dog",
     tags: ["Derry", "Tyrone", "Ulster", "Municipal Animal Control"],
@@ -2468,6 +2640,7 @@ var resources = [
   {
     title: "Friends of Rescue",
     description: "Foster-based rescue in Derry, set up in 2017, that rehomes dogs and cats.",
+    description_ga: "Eagraíocht tarrthála i nDoire a bunaíodh in 2017. Cuireann siad madraí agus cait i mbailte altrama agus faigheann siad baile nua dóibh.",
     category: ["Dogs", "Cats"],
     url: "https://www.facebook.com/friendsofrescueireland/",
     tags: ["Derry", "Ulster", "Rescue"],
@@ -2482,6 +2655,7 @@ var resources = [
   {
     title: "Furry Friends Animal Rescue & Sanctuary",
     description: "Rescues and rehabilitates abandoned, neglected, and vulnerable animals through sanctuary care, veterinary support, fostering, and responsible rehoming.",
+    description_ga: "Tarrthálann siad ainmhithe tréigthe, ainmhithe leochaileacha agus ainmhithe a ndearnadh faillí iontu. Athshlánaíonn siad iad trí thearmann, trí chúram tréidliachta agus trí altramas, agus faigheann siad baile nua dóibh go freagrach.",
     category: ["Dogs", "Cats", "Birds", "Small Animals", "Equines"],
     url: "https://jstjohn072.wixsite.com/furryfriendsrescue",
     tags: ["Mayo", "Connacht", "Sanctuary"],
@@ -2496,6 +2670,7 @@ var resources = [
   {
     title: "Grovehill Animal Trust",
     description: "Rescues and rehomes dogs and cats near Omagh, Co. Tyrone. Has a charity shop.",
+    description_ga: "Tarrthálann siad madraí agus cait gar don Ómaigh, Contae Thír Eoghain, agus faigheann siad baile nua dóibh. Tá siopa carthanais acu.",
     category: ["Dogs", "Cats"],
     url: "https://grovehillanimaltrust.org/",
     tags: ["Tyrone", "Ulster", "Rescue"],
@@ -2510,6 +2685,7 @@ var resources = [
   {
     title: "Irish Retired Greyhound Trust (IRGT)",
     description: "Promotes the welfare of retired racing greyhounds through rescue, rehabilitation, fostering, and finding loving homes for greyhounds.",
+    description_ga: "Oibríonn siad ar son cúnna atá éirithe as an rásaíocht. Tarrthálann siad iad, athshlánaíonn siad iad, cuireann siad ar altramas iad agus faigheann siad baile grámhar dóibh.",
     category: ["Dogs"],
     url: "https://irgt.ie/",
     tags: ["Limerick", "Munster", "Welfare Organization"],
@@ -2524,6 +2700,7 @@ var resources = [
   {
     title: "Kildare County Dog Pound",
     description: "Kildare's council dog shelter and warden service, at Portersize. Reunites lost dogs with their owners and rehomes others.",
+    description_ga: "Dídean madraí agus seirbhís maor madraí Chomhairle Contae Chill Dara, i gceantar Portersize. Cuireann siad madraí a chuaigh amú ar ais chuig a n-úinéirí agus faigheann siad baile nua do mhadraí eile.",
     category: ["Dogs"],
     url: "https://www.facebook.com/p/Kildare-County-Dog-Shelter-61587134289685/",
     tags: ["Kildare", "Leinster", "Municipal Animal Control"],
@@ -2538,6 +2715,7 @@ var resources = [
   {
     title: "Lisburn Dog Pound",
     description: "Municipal dog control service providing stray dog collection and rehoming services.",
+    description_ga: "Seirbhís rialaithe madraí na comhairle. Bailíonn siad madraí seachráin agus faigheann siad baile nua dóibh.",
     category: ["Dogs"],
     url: "https://www.lisburncastlereagh.gov.uk/w/stray-and-unwanted-dogs",
     tags: ["Antrim", "Down", "Ulster", "Municipal Animal Control"],
@@ -2552,6 +2730,7 @@ var resources = [
   {
     title: "The Hullabaloo Sanctuary",
     description: "Gives older dogs, and dogs due to be put down in pounds, a home for the rest of their lives. Near Enniskillen.",
+    description_ga: "Tugann siad baile don chuid eile dá saol do sheanmhadraí agus do mhadraí atá le cur chun suain i bpónaí madraí. Tá siad lonnaithe gar d'Inis Ceithleann.",
     category: ["Dogs"],
     url: "https://www.facebook.com/p/The-Hullabaloo-Sanctuary-100091445864164/",
     tags: ["Fermanagh", "Ulster", "Sanctuary"],
@@ -2566,6 +2745,7 @@ var resources = [
   {
     title: "Tipperary County Council Dog Pound",
     description: "Municipal dog control service providing stray dog collection and rehoming services.",
+    description_ga: "Seirbhís rialaithe madraí na comhairle. Bailíonn siad madraí seachráin agus faigheann siad baile nua dóibh.",
     category: ["Dogs"],
     url: "https://www.tipperarycoco.ie/veterinary/dog-rehoming",
     tags: ["Tipperary", "Munster", "Municipal Animal Control"],
@@ -2580,6 +2760,7 @@ var resources = [
   {
     title: "Tipperary Friends of Animals SPCA",
     description: "County branch of the Society for the Prevention of Cruelty to Animals (SPCA), working to prevent animal cruelty and promote welfare through rescue, rehabilitation, and rehoming services.",
+    description_ga: "Brainse contae den Chumann um Fhóirithint ar Ainmhithe (SPCA). Oibríonn siad chun drochíde d'ainmhithe a chosc agus leas ainmhithe a chur chun cinn trí ainmhithe a tharrtháil agus a athshlánú, agus trí bhaile nua a fháil dóibh.",
     category: ["Dogs", "Cats", "Small Animals"],
     url: "https://www.facebook.com/tipperaryfriendsofanimalsspca/",
     tags: ["Tipperary", "Munster", "SPCA"],
@@ -2594,6 +2775,7 @@ var resources = [
   {
     title: "Wexford Dog Rehoming Centre",
     description: "Wexford County Council's dog shelter in Ballycarney, near Enniscorthy, run by Petsfirst. Rehomes stray and unwanted dogs.",
+    description_ga: "Dídean madraí Chomhairle Contae Loch Garman i mBaile Uí Chearnaigh, gar d'Inis Córthaidh, faoi stiúir Petsfirst. Faigheann siad baile nua do mhadraí seachráin agus do mhadraí nach bhfuil ag teastáil.",
     category: ["Dogs"],
     url: "https://wexfordrehoming.ie/",
     tags: ["Wexford", "Leinster", "Rescue"],
@@ -2608,6 +2790,7 @@ var resources = [
   {
     title: "Wicklow County Council Dog Shelter",
     description: "Municipal dog control service providing stray dog collection and rehoming services.",
+    description_ga: "Seirbhís rialaithe madraí na comhairle. Bailíonn siad madraí seachráin agus faigheann siad baile nua dóibh.",
     category: ["Dogs"],
     url: "https://www.wicklow.ie/Living/Services/Environment/Veterinary-Services/Dog-Control",
     tags: ["Wicklow", "Leinster", "Municipal Animal Control"],
@@ -2622,6 +2805,7 @@ var resources = [
   {
     title: "Wild Ireland",
     description: "Sanctuary and visitor attraction in Burnfoot, Co. Donegal, home to wolves, bears, lynx and wild boar. You need a ticket to visit.",
+    description_ga: "Tearmann agus ionad cuairteoirí i mBun na hAbhann, Contae Dhún na nGall, ina gcónaíonn mic tíre, béir, lincsí agus toirc allta. Ní mór ticéad a cheannach chun cuairt a thabhairt air.",
     category: ["Wildlife"],
     url: "https://wildireland.org/",
     tags: ["Donegal", "Ulster", "Sanctuary"],
@@ -2636,6 +2820,7 @@ var resources = [
   {
     title: "Mayo Bat Rehab",
     description: "Rescues and rehabilitates injured, sick, and orphaned bats, providing specialist care and promoting bat conservation through education and awareness.",
+    description_ga: "Tarrthálann siad ialtóga atá gortaithe, tinn nó ina ndílleachtaí agus athshlánaíonn siad iad. Tugann siad sainchúram dóibh agus cuireann siad caomhnú ialtóg chun cinn trí oideachas agus feasacht.",
     category: ["Wildlife"],
     url: "https://www.facebook.com/MayoBatRehab/",
     tags: ["Mayo", "Connacht", "Rescue"],
@@ -2650,6 +2835,7 @@ var resources = [
   {
     title: "Foxys Inn Animal Sanctuary",
     description: "Gives sick, disabled and unwanted animals a home for life. Based near Lisburn.",
+    description_ga: "Tugann siad baile ar feadh a saoil d'ainmhithe tinne, d'ainmhithe faoi mhíchumas agus d'ainmhithe nach bhfuil ag teastáil. Tá siad lonnaithe gar do Lios na gCearrbhach.",
     category: ["Dogs", "Cats", "Small Animals"],
     url: "https://www.facebook.com/foxysinnanimalsanctuary/",
     tags: ["Antrim", "Ulster", "Sanctuary"],

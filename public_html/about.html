@@ -16,7 +16,7 @@
   <meta property="og:url" content="https://findarescue.ie/about.html">
   <meta property="og:type" content="website">
 
-  <title>About Us | FindARescue.ie – Ireland's Animal Rescue Database</title>
+  <title data-i18n="pageTitleAbout">About Us | FindARescue.ie – Ireland's Animal Rescue Database</title>
   <link rel="canonical" href="https://findarescue.ie/about.html">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,7 +27,7 @@
   <link rel="stylesheet" href="style.css">
   <!-- Ink and wash look: loads after style.css. After changing ink.css, raise the number on every page so visitors get the new version. -->
   <link rel="stylesheet" href="ink.css?v=8">
-  <script src="translations.js"></script>
+  <script src="translations.js?v=6"></script>
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-HE9ERV2XF4"></script>
@@ -79,11 +79,11 @@
 <!-- Navigation: shared. Keep identical in index.html, about.html and map.html (only the "active" link differs). -->
 <header class="nav-header">
   <div class="nav-container">
-    <a href="index.html" class="brand" aria-label="FindARescue.ie home">
+    <a href="index.html" class="brand" data-i18n-aria="homeLinkLabel" aria-label="FindARescue.ie home">
       <img src="images/FAR_symbol.webp" alt="" width="36" height="36">
       <span class="site-title">FindARescue<span class="tld">.ie</span></span>
     </a>
-    <nav aria-label="Main">
+    <nav data-i18n-aria="mainMenuLabel" aria-label="Main">
       <ul class="nav-tabs">
         <li><a href="index.html" data-i18n="navHome">Home</a></li>
         <li><a href="map.html" data-i18n="navMap">Map</a></li>
@@ -113,7 +113,7 @@
       </div>
       <figure class="hero-art about-photo">
         <div class="hero-logo-card photo-blob">
-          <img src="images/toast-1000.webp" srcset="images/toast-600.webp 600w, images/toast-1000.webp 1000w" sizes="(max-width: 900px) 320px, 420px" alt="Photo of author and dog Toast" width="1000" height="748" fetchpriority="high">
+          <img src="images/toast-1000.webp" srcset="images/toast-600.webp 600w, images/toast-1000.webp 1000w" sizes="(max-width: 900px) 320px, 420px" data-i18n-alt="aboutPhotoAlt" alt="Photo of author and dog Toast" width="1000" height="748" fetchpriority="high">
         </div>
         <figcaption data-i18n="aboutPhotoCaption">Me and foster dog Toast.</figcaption>
       </figure>
@@ -219,14 +219,14 @@
               <span data-i18n="aboutTrackerLabel">2026 running costs</span>
               <span class="tracker-raised" id="raisedLabel">€0</span>
             </div>
-            <div class="progress-bar-outer" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="150" aria-label="Fundraising progress">
+            <div class="progress-bar-outer" role="progressbar" aria-valuenow="0" aria-valuemin="0" aria-valuemax="150" data-i18n-aria="aboutTrackerAria" aria-label="Fundraising progress">
               <div class="progress-bar-inner" id="progressBar"></div>
             </div>
             <div class="tracker-sublabel" id="goalLabel" data-i18n="aboutTrackerGoal">Goal: €150</div>
           </div>
 
           <div class="bmc-wrapper">
-            <a href="https://buymeacoffee.com/findarescue.ie" target="_blank" rel="noopener noreferrer" class="btn btn-accent bmc-link" aria-label="Support FindARescue.ie on Buy Me a Coffee">
+            <a href="https://buymeacoffee.com/findarescue.ie" target="_blank" rel="noopener noreferrer" class="btn btn-accent bmc-link" data-i18n-aria="aboutBmcAria" aria-label="Support FindARescue.ie on Buy Me a Coffee">
               <svg class="icon" aria-hidden="true"><use href="icons.svg#i-coffee"/></svg><span data-i18n="aboutBmcButton">Buy me a coffee</span>
             </a>
             <span class="bmc-note" data-i18n="aboutBmcNote">No account needed — any amount is greatly appreciated! ☕</span>
@@ -283,7 +283,7 @@
       <p data-i18n="footerTagline">A free, volunteer-run directory of animal rescues across all 32 counties.</p>
       <p class="footer-values" data-i18n="footerValues">No ads · No sponsorship · No data sold</p>
     </div>
-    <nav class="footer-col" aria-label="Footer">
+    <nav class="footer-col" data-i18n-aria="footerMenuLabel" aria-label="Footer">
       <h2 data-i18n="footerExplore">Explore</h2>
       <a href="index.html" data-i18n="navHome">Home</a>
       <a href="map.html" data-i18n="navMap">Map</a>

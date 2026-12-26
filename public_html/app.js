@@ -106,6 +106,11 @@ function isLocationTag(tag) {
   return tag === "National" || Object.prototype.hasOwnProperty.call(countyKeys, tag);
 }
 
+// "National" isn't in countyKeys because it can't be picked in the filter.
+function locationLabel(tag) {
+  return t(tag === "National" ? "locNational" : countyKeys[tag] || tag);
+}
+
 // Lower-case and strip accents so "corcaigh" matches "Corcaigh" and
 // "baile atha" matches "Baile Átha Cliath".
 function normalise(str) {
@@ -367,7 +372,7 @@ function matchesSearch(resource, term) {
     resource.description,
     resource.description_ga,
     ...tags,
-    ...tags.map(tag => countyKeys[tag] ? t(countyKeys[tag]) : "")
+    ...tags.map(tag => isLocationTag(tag) ? locationLabel(tag) : "")
   ].map(normalise).join(" \u0000 ");
   return haystack.includes(term);
 }
@@ -611,7 +616,7 @@ function buildCard(resource) {
       const tagElement = document.createElement("span");
       tagElement.className = `tag ${tagColorClass(tag)}`;
       if (selectedTags.includes(tag)) tagElement.classList.add("selected");
-      tagElement.textContent = t(countyKeys[tag] || tag);
+      tagElement.textContent = locationLabel(tag);
       places.appendChild(tagElement);
     });
     heading.appendChild(places);

@@ -16,7 +16,7 @@
   <meta property="og:url" content="https://findarescue.ie/map.html">
   <meta property="og:type" content="website">
 
-  <title>Animal Rescue Map Ireland | FindARescue.ie</title>
+  <title data-i18n="pageTitleMap">Animal Rescue Map Ireland | FindARescue.ie</title>
   <link rel="canonical" href="https://findarescue.ie/map.html">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,7 +27,7 @@
   <link rel="stylesheet" href="style.css">
   <!-- Ink and wash look: loads after style.css. After changing ink.css, raise the number on every page so visitors get the new version. -->
   <link rel="stylesheet" href="ink.css?v=8">
-  <script src="translations.js"></script>
+  <script src="translations.js?v=6"></script>
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-HE9ERV2XF4"></script>
@@ -77,11 +77,11 @@
 <!-- Navigation: shared. Keep identical in index.html, about.html and map.html (only the "active" link differs). -->
 <header class="nav-header">
   <div class="nav-container">
-    <a href="index.html" class="brand" aria-label="FindARescue.ie home">
+    <a href="index.html" class="brand" data-i18n-aria="homeLinkLabel" aria-label="FindARescue.ie home">
       <img src="images/FAR_symbol.webp" alt="" width="36" height="36">
       <span class="site-title">FindARescue<span class="tld">.ie</span></span>
     </a>
-    <nav aria-label="Main">
+    <nav data-i18n-aria="mainMenuLabel" aria-label="Main">
       <ul class="nav-tabs">
         <li><a href="index.html" data-i18n="navHome">Home</a></li>
         <li><a href="map.html" class="active" aria-current="page" data-i18n="navMap">Map</a></li>
@@ -107,6 +107,7 @@
   <div class="map-container">
     <iframe
       src="https://www.google.com/maps/d/embed?mid=1wC0Dx4KNfyGfaCO0oU62wQJZM41yb1w&amp;ehbc=1E2430&amp;noprof=1"
+      data-i18n-title="mapFrameTitle"
       title="Map of animal rescues in Ireland"
       onload="document.getElementById('mapLoading').hidden = true"
       allowfullscreen>

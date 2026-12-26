@@ -8,6 +8,8 @@
 //     data-i18n="key"             → element text
 //     data-i18n-placeholder="key" → input placeholder
 //     data-i18n-aria="key"        → aria-label (icon-only buttons, groups)
+//     data-i18n-alt="key"         → image description
+//     data-i18n-title="key"       → title attribute (the map frame)
 //     data-src-en / data-src-ga   → image swapped per language (logos)
 // - t("key") returns the string for the current language, falling back to
 //   English, then to the key itself. It is used with textContent, so strings
@@ -15,7 +17,7 @@
 // - Rescue descriptions are translated per entry in resources.js with an
 //   optional "description_ga" field; English is shown when it's missing.
 //
-// Irish translations are always written by hand. A "ga" value that is still
+// Irish is only added once it has been approved. A "ga" value that is still
 // an English placeholder is marked  // TODO (ga)  — search for that marker.
 // ==========================================================================
 
@@ -107,6 +109,7 @@ const translations = {
     locWestmeath: "Westmeath",
     locWexford: "Wexford",
     locWicklow: "Wicklow",
+    locNational: "National",
 
     // Footer
     footerCopyright: "Copyright FindARescue.ie 2026",
@@ -191,8 +194,21 @@ const translations = {
     aboutTranslatorsTitle: "Translators",
     notFoundTitle: "Page not found",
     notFoundText: "There's nothing at this address. It may have a typo, or the page may have moved.",
+
+    // Screen reader labels and browser tab names
+    homeLinkLabel: "FindARescue.ie home",
+    mainMenuLabel: "Main",
+    footerMenuLabel: "Footer",
+    aboutPhotoAlt: "Photo of author and dog Toast",
+    mapFrameTitle: "Map of animal rescues in Ireland",
+    aboutTrackerAria: "Fundraising progress",
+    aboutBmcAria: "Support FindARescue.ie on Buy Me a Coffee",
+    pageTitleHome: "FindARescue.ie | Find Animal Rescues Across Ireland",
+    pageTitleMap: "Animal Rescue Map Ireland | FindARescue.ie",
+    pageTitleAbout: "About Us | FindARescue.ie – Ireland's Animal Rescue Database",
+    pageTitleNotFound: "Page not found | FindARescue.ie",
   },
-  // ga version 2 - 8 Oct 2026
+  // ga version 3 - 26 Dec 2026
   ga: {
     // Navigation
     navHome: "Baile",
@@ -210,9 +226,9 @@ const translations = {
     safetyModalTitle: "Beartas Sábháilteachta ar Líne",
     safetyModalP1: "Cuidíonn FindARescue.ie le daoine a nascadh le heagraíochtaí tarrthála agus athlonnaithe ainmhithe. Ní dhéanaimid grinnfhiosrú, moladh, ná fíorú ar na heagraíochtaí atá liostaithe ar an suíomh gréasáin seo.",
     safetyModalP2: "Sula ndéanann tú síntiús, uchtú, altram, nó eolas pearsanta a roinnt, molaimid duit:",
-    safetyModalLi1: "Taighde a dhéanamh ar an eagraíocht go neamhspleách.",
+    safetyModalLi1: "Déan taighde neamhspleách ar an eagraíocht.",
     safetyModalLi4: "Cuir ceisteanna faoi stair, sláinte, agus cúram an ainmhí.",
-    safetyModalLi6: "Tabhair cuairt ar an ainmhí tarrtháilte nó socraigh físghlaoch más féidir.",
+    safetyModalLi6: "Tabhair cuairt ar an eagraíocht nó socraigh físghlaoch más féidir.",
     safetyModalLi7: "Bí airdeallach faoi iarratais ar mhodhanna íocaíochta neamhghnácha nó ar íocaíochtaí práinneacha.",
     safetyModalLi8: "Ná roinn faisnéis íogair airgeadais nó eolas pearsanta go deo mura bhfuil sé riachtanach agus tú cinnte go bhfuil an eagraíocht dlisteanach.",
     safetyModalP3: "Má cheapann tú go bhfuil rud éigin amhrasach, téigh i muinín do bhreithiúnais féin agus cuir deireadh leis an teagmháil.",
@@ -229,7 +245,7 @@ const translations = {
     resetTooltip: "Athshocraigh na scagairí.",
     noResults: "Níor aimsíodh aon acmhainní. Bain triail as na roghanna scagtha a athshocrú tríd an 🔄 a chliceáil.",
     websiteLink: "Suíomh Gréasáin",
-    linkUnavailable: "not available", // TODO (ga)
+    linkUnavailable: "níl sé le fáil",
     facebookLink: "Facebook",
     instagramLink: "Instagram",
     charityBadgeTooltip: "Uimhir Charthanais Chláraithe:",
@@ -280,6 +296,7 @@ const translations = {
     locWestmeath: "An Iarmhí",
     locWexford: "Loch Garman",
     locWicklow: "Cill Mhantáin",
+    locNational: "Ar fud na tíre",
 
     // Footer
     footerCopyright: "Cóipcheart FindARescue.ie 2026",
@@ -289,81 +306,94 @@ const translations = {
     overlayText: "Níl comhordanáidí na dtarrthálacha ach neasach. Ní léiríonn siad suíomh cruinn na dtarrthálacha. Déan teagmháil leis an eagraíocht tarrthála chun an suíomh iarbhír a fháil.",
 
     // about.html
-    aboutPageTitle: "Maidir le FindARescue.ie",
+    aboutPageTitle: "Eolas faoi FindARescue.ie",
     aboutIntro: "Is é FindARescue.ie an bunachar sonraí is cuimsithí in Éirinn d'eagraíochtaí tarrthála ainmhithe, tearmainn, agus grúpaí leasa ainmhithe. Is é ár misean:",
     aboutMissionLine1: "Obair iontach na n-eagraíochtaí tarrthála ainmhithe ar fud na hÉireann a chur chun cinn",
     aboutMissionLine2: "Uchtú peataí a spreagadh in ionad iad a cheannach",
     aboutMissionLine3: "Feasacht a ardú faoi ghrúpaí leasa fiadhúlra áitiúla",
-    aboutGoalLabel: "Ár Sprioc:",
+    aboutGoalLabel: "Ár sprioc:",
     aboutGoalText: "É a dhéanamh chomh héasca agus is féidir do dhaoine eagraíochtaí tarrthála ainmhithe ar fud na hÉireann a aimsiú, tacú leo, agus nascadh leo.",
-    aboutWhoTitle: "Cé muid",
+    aboutWhoTitle: "Cé muid féin",
     aboutWhoP1: "Is tionscadal príobháideach é FindARescue.ie atá á stiúradh go hiomlán ag oibrithe deonacha. Ní fhaighimid aon mhaoiniú, deontas ná urraíocht. Ní dhéanaimid fógraíocht agus ní dhíolaimid aon sonraí úsáideoirí.",
-    aboutWhoP2: "Chuir mé an suíomh gréasáin seo le chéile toisc go bhfuil sé gar do mo chroí agus i ndiaidh dom a bheith ag obair le go leor eagraíochtaí tarrthála ainmhithe iontacha agus ar fheiceáil dom cé chomh tiomanta agus dícheallach is atá na heagraíochtaí seo. Cé go n-oibríonn siad de lá is oíche chun ainmhithe a chothú, ní bhíonn dóthain tacaíochta ná acmhainní acu riamh.",
-    aboutWhoP3: "Is é mo sprioc solas a chaitheamh ar na heagraíochtaí seo agus a chinntiú go bhfuil an pobal ar an eolas faoin obair iontach a dhéanann grúpaí tarrthála ainmhithe. Mar thoradh air sin, tá súil agam gur féidir linn níos mó ainmhithe a fháil uchtaithe in ionad ceannaithe, níos mó síntiús, níos mó oibrithe deonacha, agus níos mó tacaíochta do leas ainmhithe i gcoitinne.",
+    aboutWhoP2: "Chuir mé an suíomh gréasáin seo le chéile toisc go bhfuil sé gar do mo chroí agus i ndiaidh dom a bheith ag obair le go leor eagraíochtaí tarrthála ainmhithe iontacha agus ar fheiceáil dom cé chomh tiomanta agus dícheallach is atá na heagraíochtaí seo. Cé go n-oibríonn siad de lá is oíche chun cabhrú le hainmhithe, ní bhíonn dóthain tacaíochta ná acmhainní acu riamh.",
+    aboutWhoP3: "Is é mo sprioc solas a chaitheamh ar na heagraíochtaí seo agus a chinntiú go bhfuil an pobal ar an eolas faoin obair iontach a dhéanann grúpaí tarrthála ainmhithe. Mar thoradh air sin, tá súil agam go n-uchtófar níos mó ainmhithe in ionad iad a cheannach, agus go mbeidh níos mó síntiús, níos mó oibrithe deonacha agus níos mó tacaíochta ann do leas ainmhithe i gcoitinne.",
     aboutWhoP4: "Nóta: Ní eagraíocht tarrthála ná carthanachta é FindARescue.ie agus ní iarrfaimid síntiúis uait go deo. Tuairiscigh aon teachtaireachtaí amhrasacha láithreach.",
     aboutPhotoCaption: "Mise agus madra altrama, Toast.",
     aboutForWhoTitle: "Cé dó a bhfuil an suíomh gréasáin seo",
-    aboutForWhoIntro: "Tá an suíomh gréasáin seo úsáideach do go leor daoine, lena n-áirítear:",
+    aboutForWhoIntro: "Tá an suíomh gréasáin seo úsáideach do go leor daoine, mar shampla:",
     aboutForWhoLi1: "Uchtaitheoirí peataí ionchasacha nó tithe altrama",
-    aboutForWhoLi2: "Daoine atá ag iarraidh ainmhí a thabhairt isteach",
+    aboutForWhoLi2: "Daoine atá ag iarraidh ainmhí a thabhairt suas",
     aboutForWhoLi3: "Aon duine atá tar éis teacht ar ainmhí gortaithe",
     aboutForWhoLi4: "Deontóirí agus oibrithe deonacha tarrthála ainmhithe",
-    aboutForWhoLi5: "Abhcóidí leasa ainmhithe",
-    aboutNotForIntro: "Go ginearálta, ní chlúdaímid aon ghníomhaíocht chorparáideach, lena n-áirítear:",
+    aboutForWhoLi5: "Daoine a sheasann ar son leas ainmhithe",
+    aboutNotForIntro: "Go ginearálta, ní chlúdaímid aon ghníomhaíocht chorparáideach, cosúil le:",
     aboutNotForLi1: "Pórú, ceannach nó díol ainmhithe",
     aboutNotForLi2: "Siopaí peataí",
     aboutNotForLi3: "Ainmhithe seirbhíse",
-    aboutNotForLi4: "Seirbhísí grúmaeireachta, siúlóide, nó oiliúna",
+    aboutNotForLi4: "Seirbhísí grúmaeireachta, oiliúna nó siúil madraí",
     aboutNotForLi5: "Srianadh lotnaidí",
     aboutContactTitle: "Déan teagmháil linn",
     aboutContactIntro: "Más eagraíocht tarrthála ainmhithe thú nach bhfuil liostaithe ar ár n-ardán fós, nó má thugann tú faoi deara aon eolas atá le nuashonrú, déan teagmháil linn le do thoil. Táimid ag leathnú ár mbunachair sonraí i gcónaí lena chinntiú go bhfanann sé mar an acmhainn is cuimsithí do tharrtháil ainmhithe in Éirinn.",
     aboutContactEmail: "Ríomhphost: info@findarescue.ie",
     aboutContactInstagram: "Instagram:",
-    aboutContactFeedback: "Ba bhreá linn cloisteáil faoi d'aiseolas, do mholtaí, nó aon cheisteanna atá agat.",
+    aboutContactFeedback: "Ba bhreá linn d'aiseolas, do mholtaí nó aon cheisteanna atá agat a chloisteáil.",
     aboutSupportTitle: "Tacaigh linn",
     aboutSupportIntro: "Reáchtálaim FindARescue.ie go hiomlán liom féin gan fógraíocht ná urraíocht ar bith. Bíonn costas beag ag baint le coinneáil an tsuímh ar líne gach bliain:",
     aboutSupportHosting: "Óstáil — €114.38 / bliain",
     aboutSupportDomain: "Fearann — €36.99 / bliain",
-    aboutSupportOutro: "Dá mba rud é gur mhaith leat cuidiú le FindARescue.ie a choinneáil ag rith, chuideodh suim bheag airgead fiú. Téann gach cent ar chostais reatha — gan aon rud eile.",
+    aboutSupportOutro: "Dá mba rud é gur mhaith leat cuidiú le FindARescue.ie a choinneáil ag rith, chuideodh suim bheag airgid fiú. Téann gach cent ar chostais reatha — gan aon rud eile.",
     aboutTrackerLabel: "Costais reatha 2026",
     aboutTrackerGoal: "Sprioc: €150",
     aboutBmcNote: "Níl cuntas ag teastáil — táimid buíoch as aon mhéid! ☕",
 
     // Redesign (2026) — new UI strings
-    skipToResults: "Skip to results", // TODO (ga)
-    skipToContent: "Skip to content", // TODO (ga)
-    heroTitle: "Aimsigh eagraíocht tarrthála ainmhithe in aice leat", // TODO (ga)
-    heroTrust: "Listings aren't vetted or endorsed.", // TODO (ga)
-    searchClear: "Clear search", // TODO (ga)
-    categoriesLabel: "Animal type", // TODO (ga)
-    resultsCount: "{n} organisations", // TODO (ga)
-    resultsCountOne: "1 organisation", // TODO (ga)
-    clearFilters: "Clear filters", // TODO (ga)
-    noResultsTitle: "No rescues match your search", // TODO (ga)
-    noResultsHint: "Try a different word or county, or clear your filters to see every organisation.", // TODO (ga)
-    charityBadgeLabel: "Carthanacht chláraithe", // TODO (ga)
-    charityCopyHint: "Click to copy", // TODO (ga)
-    charityCopied: "Copied", // TODO (ga)
-    inactiveLabel: "May be inactive", // TODO (ga)
-    cardAnimalsLabel: "Mostly works with:", // TODO (ga)
-    cardLocationLabel: "Location:", // TODO (ga)
-    closeLabel: "Dún", // TODO (ga)
-    footerTagline: "A free, volunteer-run directory of animal rescues across all 32 counties.", // TODO (ga)
-    footerValues: "No ads · No sponsorship · No data sold", // TODO (ga)
-    footerExplore: "Explore", // TODO (ga)
-    footerContact: "Contact", // TODO (ga)
-    mapTitle: "Rescue map", // TODO (ga)
-    mapBrowseList: "Browse as a list", // TODO (ga)
-    mapLoading: "Loading map…", // TODO (ga)
-    mapDismiss: "Dún", // TODO (ga)
-    aboutBmcButton: "Buy me a coffee", // TODO (ga)
-    aboutRaised: "raised", // TODO (ga)
-    aboutContributorsTitle: "Contributors", // TODO (ga)
-    aboutContributorsIntro: "I am so grateful to everyone who has contributed to FindARescue. These lovely people all helped the development of the website and I am extremely thankful for them:", // TODO (ga)
-    aboutDonorsTitle: "Donors", // TODO (ga)
-    aboutTranslatorsTitle: "Translators", // TODO (ga)
-    notFoundTitle: "Page not found", // TODO (ga)
-    notFoundText: "There's nothing at this address. It may have a typo, or the page may have moved.", // TODO (ga)
+    skipToResults: "Léim chuig na torthaí",
+    skipToContent: "Léim chuig an ábhar",
+    heroTitle: "Aimsigh eagraíocht tarrthála ainmhithe i do cheantar",
+    heroTrust: "Níl na heagraíochtaí grinnfhiosraithe ná molta againn.",
+    searchClear: "Glan an cuardach",
+    categoriesLabel: "Cineál ainmhí",
+    resultsCount: "Eagraíochtaí: {n}",
+    resultsCountOne: "Eagraíocht amháin",
+    clearFilters: "Glan na scagairí",
+    noResultsTitle: "Níl aon eagraíocht ag teacht le do chuardach",
+    noResultsHint: "Bain triail as focal nó contae eile, nó glan na scagairí chun gach eagraíocht a fheiceáil.",
+    charityBadgeLabel: "Carthanacht chláraithe",
+    charityCopyHint: "Cliceáil chun cóipeáil",
+    charityCopied: "Cóipeáilte",
+    inactiveLabel: "Neamhghníomhach, b'fhéidir",
+    cardAnimalsLabel: "Ag obair go príomha le:",
+    cardLocationLabel: "Suíomh:",
+    closeLabel: "Dún",
+    footerTagline: "Eolaire saor in aisce d'eagraíochtaí tarrthála ainmhithe sna 32 contae, á reáchtáil ag oibrithe deonacha.",
+    footerValues: "Gan fógraí · Gan urraíocht · Ní dhíoltar sonraí",
+    footerExplore: "Taiscéal",
+    footerContact: "Teagmháil",
+    mapTitle: "Léarscáil na n-eagraíochtaí tarrthála",
+    mapBrowseList: "Brabhsáil mar liosta",
+    mapLoading: "Léarscáil á lódáil…",
+    mapDismiss: "Dún",
+    aboutBmcButton: "Ceannaigh caife dom",
+    aboutRaised: "bailithe",
+    aboutContributorsTitle: "Lucht cuidithe",
+    aboutContributorsIntro: "Táim fíorbhuíoch de gach duine a chuidigh le FindARescue. Chuidigh na daoine deasa seo ar fad le forbairt an tsuímh agus táim thar a bheith buíoch díobh:",
+    aboutDonorsTitle: "Deontóirí",
+    aboutTranslatorsTitle: "Aistritheoirí",
+    notFoundTitle: "Níor aimsíodh an leathanach",
+    notFoundText: "Níl aon rud ag an seoladh seo. B'fhéidir go bhfuil botún cló ann, nó gur bogadh an leathanach.",
+
+    // Screen reader labels and browser tab names
+    homeLinkLabel: "Leathanach baile FindARescue.ie",
+    mainMenuLabel: "Príomh-roghchlár",
+    footerMenuLabel: "Buntásc",
+    aboutPhotoAlt: "Grianghraf den údar agus de Toast, an madra",
+    mapFrameTitle: "Léarscáil d'eagraíochtaí tarrthála ainmhithe in Éirinn",
+    aboutTrackerAria: "Dul chun cinn an tiomsaithe airgid",
+    aboutBmcAria: "Tacaigh le FindARescue.ie ar Buy Me a Coffee",
+    pageTitleHome: "FindARescue.ie | Aimsigh eagraíochtaí tarrthála ainmhithe ar fud na hÉireann",
+    pageTitleMap: "Léarscáil tarrthála ainmhithe na hÉireann | FindARescue.ie",
+    pageTitleAbout: "Maidir linn | FindARescue.ie – Bunachar sonraí tarrthála ainmhithe na hÉireann",
+    pageTitleNotFound: "Níor aimsíodh an leathanach | FindARescue.ie",
   },
 
 };
@@ -428,6 +458,14 @@ function applyTranslations() {
   // aria-label attributes (icon-only buttons, groups)
   document.querySelectorAll("[data-i18n-aria]").forEach((el) => {
     el.setAttribute("aria-label", t(el.getAttribute("data-i18n-aria")));
+  });
+
+  // Image descriptions and title attributes
+  document.querySelectorAll("[data-i18n-alt]").forEach((el) => {
+    el.alt = t(el.getAttribute("data-i18n-alt"));
+  });
+  document.querySelectorAll("[data-i18n-title]").forEach((el) => {
+    el.title = t(el.getAttribute("data-i18n-title"));
   });
 
   // Logo swap — elements tagged with data-src-en / data-src-ga. If the Irish
