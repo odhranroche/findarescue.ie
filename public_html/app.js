@@ -561,7 +561,7 @@ function buildCard(resource) {
   card.className = "card" + (status.inactive ? " is-inactive" : "");
   card.setAttribute("aria-label", status.title);
 
-  // --- Header: logo (or initials fallback), title
+  // --- Header: logo (or initials fallback), title, location
   const head = document.createElement("div");
   head.className = "card-head";
 
@@ -596,6 +596,27 @@ function buildCard(resource) {
   title.appendChild(mainLink);
   if (resource.rcn) title.appendChild(buildCharityTick(resource.rcn));
   heading.appendChild(title);
+
+  // --- Location tags, under the name
+  if (locTags.length) {
+    const places = document.createElement("div");
+    places.className = "tags-container";
+    places.innerHTML = icon("pin", "tags-icon");
+    // The pin is what tells sighted visitors these are places, so give it a name
+    const pin = places.firstElementChild;
+    pin.removeAttribute("aria-hidden");
+    pin.setAttribute("role", "img");
+    pin.setAttribute("aria-label", t("cardLocationLabel"));
+    locTags.forEach(tag => {
+      const tagElement = document.createElement("span");
+      tagElement.className = `tag ${tagColorClass(tag)}`;
+      if (selectedTags.includes(tag)) tagElement.classList.add("selected");
+      tagElement.textContent = t(countyKeys[tag] || tag);
+      places.appendChild(tagElement);
+    });
+    heading.appendChild(places);
+  }
+
   head.appendChild(heading);
 
   card.appendChild(head);
@@ -620,26 +641,6 @@ function buildCard(resource) {
 
   // --- Animals
   card.appendChild(buildAnimalRow(resource));
-
-  // --- Location tags
-  if (locTags.length) {
-    const places = document.createElement("div");
-    places.className = "tags-container";
-    places.innerHTML = icon("pin", "tags-icon");
-    // The pin is what tells sighted visitors these are places, so give it a name
-    const pin = places.firstElementChild;
-    pin.removeAttribute("aria-hidden");
-    pin.setAttribute("role", "img");
-    pin.setAttribute("aria-label", t("cardLocationLabel"));
-    locTags.forEach(tag => {
-      const tagElement = document.createElement("span");
-      tagElement.className = `tag ${tagColorClass(tag)}`;
-      if (selectedTags.includes(tag)) tagElement.classList.add("selected");
-      tagElement.textContent = t(countyKeys[tag] || tag);
-      places.appendChild(tagElement);
-    });
-    card.appendChild(places);
-  }
 
   // --- Actions. These are siblings of mainLink, NOT nested inside it —
   // nested <a> tags are invalid HTML and unreliable on mobile.
