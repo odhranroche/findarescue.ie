@@ -373,7 +373,7 @@ function matchesSearch(resource, term) {
 }
 
 function matchesLocation(resource) {
-  return selectedTags.length === 0 || (resource.tags || []).some(tag => selectedTags.includes(tag));
+  return selectedTags.length === 0 || (resource.tags || []).some(tag => tag === "National" || selectedTags.includes(tag));
 }
 
 function matchesCategory(resource, cat) {
