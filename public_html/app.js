@@ -384,10 +384,12 @@ function matchesCategory(resource, cat) {
 // Registered-charity tick
 // A small tick after the rescue's name. Hover / keyboard focus (desktop) or
 // a tap (touch) shows "Registered charity number: X" in one shared bubble.
+// Clicking or tapping the tick, or the bubble itself, copies the number.
 // The animal row on each card uses the same bubble for the animals' names.
 // ==========================================================================
 let charityTipEl = null;
 let charityTipOwner = null;
+let charityTipTimer = 0;
 let lastPointerType = "mouse";
 
 function charityTipText(rcn) {
@@ -401,15 +403,29 @@ function getCharityTip() {
     charityTipEl.className = "charity-tip";
     charityTipEl.setAttribute("role", "tooltip");
     charityTipEl.hidden = true;
+    // The mouse can move onto the charity bubble and click it to copy too
+    charityTipEl.addEventListener("pointerenter", () => clearTimeout(charityTipTimer));
+    charityTipEl.addEventListener("pointerleave", (e) => { if (e.pointerType === "mouse" && charityTipOwner?.dataset.copy) hideCharityTip(); });
+    charityTipEl.addEventListener("mousedown", (e) => e.preventDefault()); // keeps focus on the tick
+    charityTipEl.addEventListener("click", () => { if (charityTipOwner?.dataset.copy) copyCharityNumber(charityTipOwner); });
     document.body.appendChild(charityTipEl);
   }
   return charityTipEl;
 }
 
-function showCharityTip(btn) {
+function showCharityTip(btn, hint = btn.dataset.hint) {
   const tip = getCharityTip();
+  clearTimeout(charityTipTimer);
   tip.textContent = btn.dataset.tip;
+  tip.classList.toggle("is-copyable", !!btn.dataset.copy);
+  if (hint) {
+    const line = document.createElement("span");
+    line.id = "charityTipHint";
+    line.textContent = hint;
+    tip.appendChild(line);
+  }
   tip.hidden = false;
+  tip.style.left = "0px"; // measure at full width, not squeezed against the screen edge
   const r = btn.getBoundingClientRect();
   const margin = 8;
   const left = Math.max(margin, Math.min(r.left + r.width / 2 - tip.offsetWidth / 2, window.innerWidth - tip.offsetWidth - margin));
@@ -418,7 +434,7 @@ function showCharityTip(btn) {
   tip.style.left = left + "px";
   tip.style.top = top + "px";
   if (charityTipOwner && charityTipOwner !== btn) charityTipOwner.removeAttribute("aria-describedby");
-  btn.setAttribute("aria-describedby", "charityTip");
+  btn.setAttribute("aria-describedby", hint ? "charityTipHint" : "charityTip");
   charityTipOwner = btn;
 }
 
@@ -427,7 +443,32 @@ function hideCharityTip() {
   charityTipEl.hidden = true;
   if (charityTipOwner) charityTipOwner.removeAttribute("aria-describedby");
   charityTipOwner = null;
+  document.getElementById("copyStatus").textContent = "";
   return true;
+}
+
+// Browsers let a click copy text without asking permission. Some in-app
+// browsers block the newer way, so the older copy command is the fallback.
+async function copyText(text) {
+  try {
+    await navigator.clipboard.writeText(text);
+    return true;
+  } catch {
+    const putText = (e) => { e.clipboardData.setData("text/plain", text); e.preventDefault(); };
+    document.addEventListener("copy", putText);
+    const copied = document.execCommand("copy");
+    document.removeEventListener("copy", putText);
+    return copied;
+  }
+}
+
+async function copyCharityNumber(btn) {
+  if (charityTipOwner !== btn) showCharityTip(btn, "");
+  const copied = await copyText(btn.dataset.copy);
+  if (charityTipOwner !== btn) return; // moved away in the meantime
+  // If copying is blocked, the bubble just keeps showing the number
+  showCharityTip(btn, copied ? t("charityCopied") : "");
+  if (copied) document.getElementById("copyStatus").textContent = t("charityCopied");
 }
 
 function buildCharityTick(rcn) {
@@ -436,20 +477,18 @@ function buildCharityTick(rcn) {
   btn.type = "button";
   btn.className = "charity-tick";
   btn.dataset.tip = text;
+  btn.dataset.hint = t("charityCopyHint");
+  btn.dataset.copy = rcn;
   btn.setAttribute("aria-label", text);
   btn.innerHTML = icon("badge");
-  btn.addEventListener("pointerdown", (e) => { lastPointerType = e.pointerType; });
-  btn.addEventListener("keydown", () => { lastPointerType = "key"; });
   btn.addEventListener("pointerenter", (e) => { if (e.pointerType === "mouse") showCharityTip(btn); });
-  btn.addEventListener("pointerleave", (e) => { if (e.pointerType === "mouse" && document.activeElement !== btn) hideCharityTip(); });
+  btn.addEventListener("pointerleave", (e) => {
+    // The short wait gives the mouse time to reach the bubble
+    if (e.pointerType === "mouse" && !btn.matches(":focus-visible")) charityTipTimer = setTimeout(hideCharityTip, 250);
+  });
   btn.addEventListener("focus", () => { if (btn.matches(":focus-visible")) showCharityTip(btn); });
   btn.addEventListener("blur", hideCharityTip);
-  btn.addEventListener("click", () => {
-    // Mouse users already see the bubble from hovering, so a click keeps it
-    // open; touch and keyboard users toggle it.
-    if (lastPointerType === "mouse" || charityTipOwner !== btn || charityTipEl.hidden) showCharityTip(btn);
-    else hideCharityTip();
-  });
+  btn.addEventListener("click", () => copyCharityNumber(btn));
   return btn;
 }
 
@@ -511,10 +550,12 @@ function buildAnimalRow(resource) {
 function buildCard(resource) {
   const status = parseStatus(resource);
   const tags = resource.tags || [];
-  const locTags = tags.filter(isLocationTag);
-  // Most specific to least: counties, then provinces, then National.
-  const locRank = tag => tag === "National" ? 2 : PROVINCES.includes(tag) ? 1 : 0;
-  locTags.sort((a, b) => locRank(a) - locRank(b));
+  // Cards show the counties, then National. Provinces stay in resources.js for the
+  // filter and search, and only show here if a listing has no other location.
+  let locTags = tags.filter(isLocationTag);
+  const withoutProvinces = locTags.filter(tag => !PROVINCES.includes(tag));
+  if (withoutProvinces.length) locTags = withoutProvinces;
+  locTags.sort((a, b) => (a === "National") - (b === "National"));
 
   const card = document.createElement("article");
   card.className = "card" + (status.inactive ? " is-inactive" : "");
@@ -767,7 +808,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   // Shared bubble (charity tick, animal names): close on any outside tap, scroll or resize
-  document.addEventListener("click", (e) => { if (!e.target.closest(".charity-tick, .card-animal")) hideCharityTip(); });
+  document.addEventListener("click", (e) => { if (!e.target.closest(".charity-tick, .charity-tip, .card-animal")) hideCharityTip(); });
   window.addEventListener("scroll", hideCharityTip, { passive: true });
   window.addEventListener("resize", hideCharityTip);
 

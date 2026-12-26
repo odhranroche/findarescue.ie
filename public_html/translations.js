@@ -169,6 +169,8 @@ const translations = {
     noResultsTitle: "No rescues match your search",
     noResultsHint: "Try a different word or county, or clear your filters to see every organisation.",
     charityBadgeLabel: "Registered charity",
+    charityCopyHint: "Click to copy",
+    charityCopied: "Copied",
     inactiveLabel: "May be inactive",
     cardAnimalsLabel: "Mostly works with:",
     cardLocationLabel: "Location:",
@@ -340,6 +342,8 @@ const translations = {
     noResultsTitle: "No rescues match your search", // TODO (ga)
     noResultsHint: "Try a different word or county, or clear your filters to see every organisation.", // TODO (ga)
     charityBadgeLabel: "Carthanacht chláraithe", // TODO (ga)
+    charityCopyHint: "Click to copy", // TODO (ga)
+    charityCopied: "Copied", // TODO (ga)
     inactiveLabel: "May be inactive", // TODO (ga)
     cardAnimalsLabel: "Mostly works with:", // TODO (ga)
     cardLocationLabel: "Location:", // TODO (ga)

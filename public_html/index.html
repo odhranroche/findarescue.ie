@@ -29,7 +29,7 @@
 
   <link rel="stylesheet" href="style.css">
   <!-- Ink and wash look: loads after style.css. After changing ink.css, raise the number on every page so visitors get the new version. -->
-  <link rel="stylesheet" href="ink.css?v=6">
+  <link rel="stylesheet" href="ink.css?v=7">
 
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-HE9ERV2XF4"></script>
@@ -161,6 +161,7 @@
 
         <div class="results-meta">
           <p class="results-count" id="resultsCount" aria-live="polite"></p>
+          <p class="visually-hidden" id="copyStatus" role="status"></p>
           <div class="chip-row" id="locationChips"></div>
           <button type="button" class="link-btn reset-button" id="resetBtn" onclick="resetFilters()" hidden>
             <svg class="icon" aria-hidden="true"><use href="icons.svg#i-reset"/></svg>
@@ -235,8 +236,8 @@
      Kept at the end of <body> so the page paints before the scripts download.
      After changing one of these files, raise its number so visitors get the new version. -->
 <script src="resources.js?v=3"></script>
-<script src="translations.js?v=3"></script>
-<script src="app.js?v=4"></script>
+<script src="translations.js?v=4"></script>
+<script src="app.js?v=6"></script>
 
 </body>
 </html>
